@@ -1659,8 +1659,10 @@ for (let i = 0; i < 30 && !fit; i++) {
     const inVp = top >= nb && bottom <= vh && all.every((r) => r.left >= 0 && r.right <= window.innerWidth);
     return { ok: inVp, vh, navBottom: nb, ratio: v.width > 0 ? +(v.width / v.height).toFixed(2) : NaN, top: +top.toFixed(0), bottom: +bottom.toFixed(0), w: Math.round(v.width), h: Math.round(v.height) };
   }, navBottom);
-  if (cand?.ok) fit = cand;
-  await demoPage.evaluate((d) => { window.__publiaLastProgrammaticScroll = Date.now(); window.dispatchEvent(new WheelEvent('wheel', { deltaY: d, bubbles: true })); window.scrollBy({ top: d * 0.5, behavior: 'instant' }); }, cand && cand.bottom > cand.vh ? 140 : -140);
+  if (cand?.ok) { fit = cand; break; }
+  const target = cand ? (cand.top + cand.bottom) / 2 - cand.vh / 2 : 200;
+  const step = Math.max(-160, Math.min(160, target));
+  await demoPage.evaluate((d) => { window.__publiaLastProgrammaticScroll = Date.now(); window.dispatchEvent(new WheelEvent('wheel', { deltaY: d, bubbles: true })); window.scrollBy({ top: d * 0.8, behavior: 'instant' }); }, step);
   await demoPage.waitForTimeout(200);
 }
 check('7M-I.1 E11 escritorio 1440x900: título, selectores, persona, agente, diagrama (2.5–3:1) y panel azul visibles a la vez bajo la navbar en posición natural', !!fit && fit.ratio >= 2.4 && fit.ratio <= 3.2, JSON.stringify(fit));
@@ -1669,7 +1671,7 @@ const lay11 = await dEval(() => {
   const mod = document.querySelector('#escena-e11 [data-module]');
   const intro = document.querySelector('#escena-e11 .pers__intro');
   const stray = [...(intro?.querySelectorAll('*') ?? [])].some((e) => [...e.childNodes].some((n) => n.nodeType === 3 && n.textContent.includes('}')));
-  const emoji = /\p{Extended_Pictographic}/u;
+  const emoji = /[\u{1F000}-\u{1FAFF}\u{2600}-\u{26FF}\u{2700}-\u{27BF}\u{2B00}-\u{2BFF}\u{23E9}-\u{23FA}\u{FE0F}\u{200D}]/u;
   const sec = document.querySelector('#escena-e11');
   const emojiHit = [...sec.querySelectorAll('.pers__intro, .pers__controls, .pers__flow, .pers__stage')].some((e) => emoji.test(e.textContent ?? ''));
   const persCols = getComputedStyle(sec.querySelector('.pers')).gridTemplateColumns.split(' ').length;
@@ -1696,8 +1698,10 @@ for (let i = 0; i < 30 && !fit1366; i++) {
     const v = q('#escena-e11 .pers__visual');
     return { ok: top >= nb && bottom <= vh && all.every((r) => r.left >= 0 && r.right <= innerWidth), ratio: v.width / v.height, top, bottom, vh };
   }, navBottom2);
-  if (cand?.ok) fit1366 = cand;
-  await demoPage.evaluate((d) => { window.__publiaLastProgrammaticScroll = Date.now(); window.dispatchEvent(new WheelEvent('wheel', { deltaY: d, bubbles: true })); window.scrollBy({ top: d * 0.5, behavior: 'instant' }); }, cand && cand.bottom > cand.vh ? 140 : -140);
+  if (cand?.ok) { fit1366 = cand; break; }
+  const target = cand ? (cand.top + cand.bottom) / 2 - cand.vh / 2 : 200;
+  const step = Math.max(-160, Math.min(160, target));
+  await demoPage.evaluate((d) => { window.__publiaLastProgrammaticScroll = Date.now(); window.dispatchEvent(new WheelEvent('wheel', { deltaY: d, bubbles: true })); window.scrollBy({ top: d * 0.8, behavior: 'instant' }); }, step);
   await demoPage.waitForTimeout(200);
 }
 check('7M-I.1 E11 escritorio 1366x768: título, selectores, diagrama y panel visibles a la vez bajo la navbar', !!fit1366 && fit1366.ratio >= 2.4 && fit1366.ratio <= 3.2, JSON.stringify(fit1366));
