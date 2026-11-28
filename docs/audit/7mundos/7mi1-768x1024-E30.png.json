@@ -4,7 +4,7 @@
     1024
   ],
   "scene": "E30",
-  "placed": false,
+  "placed": true,
   "expectedTitle": "Vamos a conocernos",
   "interaction": {
     "formsHome": 1,
@@ -22,7 +22,7 @@
   "opacity": "1",
   "sceneRect": {
     "x": 0,
-    "y": -227,
+    "y": -476,
     "w": 768,
     "h": 1923.9
   },
@@ -34,12 +34,12 @@
       "found": true,
       "rect": {
         "x": 32,
-        "y": -115,
+        "y": -364,
         "w": 704,
         "h": 615.3
       },
-      "top": -115,
-      "bottom": 500.4,
+      "top": -364,
+      "bottom": 251.4,
       "left": 32,
       "right": 736,
       "inViewport": false,
@@ -52,12 +52,12 @@
       "found": true,
       "rect": {
         "x": 73,
-        "y": -74,
+        "y": -323,
         "w": 622,
         "h": 214.7
       },
-      "top": -74,
-      "bottom": 140.7,
+      "top": -323,
+      "bottom": -108.3,
       "left": 73,
       "right": 695,
       "inViewport": false,
@@ -70,15 +70,15 @@
       "found": true,
       "rect": {
         "x": 73,
-        "y": 182.7,
+        "y": -66.3,
         "w": 411.1,
         "h": 24.3
       },
-      "top": 182.7,
-      "bottom": 207,
+      "top": -66.3,
+      "bottom": -42,
       "left": 73,
       "right": 484.1,
-      "inViewport": true,
+      "inViewport": false,
       "opacity": "1",
       "display": "block",
       "visibility": "visible",
@@ -88,12 +88,12 @@
       "found": true,
       "rect": {
         "x": 73,
-        "y": 312.1,
+        "y": 63.1,
         "w": 544,
         "h": 147.3
       },
-      "top": 312.1,
-      "bottom": 459.4,
+      "top": 63.1,
+      "bottom": 210.4,
       "left": 73,
       "right": 617,
       "inViewport": true,
@@ -106,15 +106,15 @@
       "found": true,
       "rect": {
         "x": 32,
-        "y": 524.4,
+        "y": 275.4,
         "w": 704,
         "h": 535.9
       },
-      "top": 524.4,
-      "bottom": 1060.3,
+      "top": 275.4,
+      "bottom": 811.3,
       "left": 32,
       "right": 736,
-      "inViewport": false,
+      "inViewport": true,
       "opacity": "1",
       "display": "grid",
       "visibility": "visible",
@@ -124,12 +124,12 @@
       "found": true,
       "rect": {
         "x": 57,
-        "y": 578.4,
+        "y": 329.4,
         "w": 654,
         "h": 48
       },
-      "top": 578.4,
-      "bottom": 626.4,
+      "top": 329.4,
+      "bottom": 377.4,
       "left": 57,
       "right": 711,
       "inViewport": true,
@@ -142,12 +142,12 @@
       "found": true,
       "rect": {
         "x": 57,
-        "y": 809.4,
+        "y": 560.4,
         "w": 654,
         "h": 83
       },
-      "top": 809.4,
-      "bottom": 892.4,
+      "top": 560.4,
+      "bottom": 643.4,
       "left": 57,
       "right": 711,
       "inViewport": true,
@@ -160,12 +160,12 @@
       "found": true,
       "rect": {
         "x": 57,
-        "y": 930.8,
+        "y": 681.8,
         "w": 302.8,
         "h": 55.6
       },
-      "top": 930.8,
-      "bottom": 986.4,
+      "top": 681.8,
+      "bottom": 737.4,
       "left": 57,
       "right": 359.8,
       "inViewport": true,
@@ -178,12 +178,12 @@
       "found": true,
       "rect": {
         "x": 32,
-        "y": 1100.3,
+        "y": 851.3,
         "w": 704,
         "h": 484.6
       },
-      "top": 1100.3,
-      "bottom": 1584.9,
+      "top": 851.3,
+      "bottom": 1335.9,
       "left": 32,
       "right": 736,
       "inViewport": false,
@@ -199,7 +199,7 @@
       "found": true,
       "rect": {
         "x": 32,
-        "y": 524.4,
+        "y": 275.4,
         "w": 704,
         "h": 535.9
       }
@@ -208,7 +208,7 @@
       "found": true,
       "rect": {
         "x": 57,
-        "y": 930.8,
+        "y": 681.8,
         "w": 302.8,
         "h": 55.6
       }
@@ -217,7 +217,7 @@
       "found": true,
       "rect": {
         "x": 73,
-        "y": 182.7,
+        "y": -66.3,
         "w": 411.1,
         "h": 24.3
       }
@@ -226,7 +226,7 @@
       "found": true,
       "rect": {
         "x": 57,
-        "y": 578.4,
+        "y": 329.4,
         "w": 654,
         "h": 48
       }
@@ -239,6 +239,6 @@
     "form",
     "submit"
   ],
-  "keyAllInViewport": false,
+  "keyAllInViewport": true,
   "captureError": null
 }

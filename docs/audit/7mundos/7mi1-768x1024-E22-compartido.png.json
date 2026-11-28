@@ -4,7 +4,7 @@
     1024
   ],
   "scene": "E22-compartido",
-  "placed": false,
+  "placed": true,
   "expectedTitle": "¿Cómo quieres repartir tu capacidad?",
   "interaction": {
     "mode": "compartido",
@@ -18,7 +18,7 @@
   "opacity": "1",
   "sceneRect": {
     "x": 0,
-    "y": -1126.9,
+    "y": -1375.9,
     "w": 768,
     "h": 2792.5
   },
@@ -30,12 +30,12 @@
       "found": true,
       "rect": {
         "x": 32,
-        "y": -982.9,
+        "y": -1231.9,
         "w": 643.5,
         "h": 77.8
       },
-      "top": -982.9,
-      "bottom": -905.2,
+      "top": -1231.9,
+      "bottom": -1154.2,
       "left": 32,
       "right": 675.5,
       "inViewport": false,
@@ -48,12 +48,12 @@
       "found": true,
       "rect": {
         "x": 32,
-        "y": -667.9,
+        "y": -916.9,
         "w": 704,
         "h": 1962.4
       },
-      "top": -667.9,
-      "bottom": 1294.5,
+      "top": -916.9,
+      "bottom": 1045.5,
       "left": 32,
       "right": 736,
       "inViewport": false,
@@ -66,12 +66,12 @@
       "found": true,
       "rect": {
         "x": 32,
-        "y": -667.9,
+        "y": -916.9,
         "w": 704,
         "h": 1253.4
       },
-      "top": -667.9,
-      "bottom": 585.5,
+      "top": -916.9,
+      "bottom": 336.5,
       "left": 32,
       "right": 736,
       "inViewport": false,
@@ -84,12 +84,12 @@
       "found": true,
       "rect": {
         "x": 57,
-        "y": -586.8,
+        "y": -835.8,
         "w": 654,
         "h": 309.2
       },
-      "top": -586.8,
-      "bottom": -277.6,
+      "top": -835.8,
+      "bottom": -526.6,
       "left": 57,
       "right": 711,
       "inViewport": false,
@@ -102,12 +102,12 @@
       "found": true,
       "rect": {
         "x": 57,
-        "y": -229.6,
+        "y": -478.6,
         "w": 654,
         "h": 629.4
       },
-      "top": -229.6,
-      "bottom": 399.8,
+      "top": -478.6,
+      "bottom": 150.8,
       "left": 57,
       "right": 711,
       "inViewport": false,
@@ -120,12 +120,12 @@
       "found": true,
       "rect": {
         "x": 32,
-        "y": 609.5,
+        "y": 360.5,
         "w": 704,
         "h": 685
       },
-      "top": 609.5,
-      "bottom": 1294.5,
+      "top": 360.5,
+      "bottom": 1045.5,
       "left": 32,
       "right": 736,
       "inViewport": false,
@@ -138,51 +138,33 @@
       "found": true,
       "rect": {
         "x": 64,
-        "y": 634.5,
+        "y": 385.5,
         "w": 640,
         "h": 472
       },
-      "top": 634.5,
-      "bottom": 1106.5,
+      "top": 385.5,
+      "bottom": 857.5,
       "left": 64,
       "right": 704,
-      "inViewport": false,
+      "inViewport": true,
       "opacity": "1",
       "display": "block",
       "visibility": "visible",
       "text": "SISTEMA ILUSTRATIVO           TU NEGOCIO  50 / 100  SOCIOS Y BECARIOS  25 / 100 "
     },
-    "racks": {
-      "found": true,
-      "rect": {
-        "x": 61.9,
-        "y": 699.6,
-        "w": 644.2,
-        "h": 391.2
-      },
-      "top": 699.6,
-      "bottom": 1090.8,
-      "left": 61.9,
-      "right": 706.1,
-      "inViewport": false,
-      "opacity": "1",
-      "display": "block",
-      "visibility": "visible",
-      "text": "TU NEGOCIO  50 / 100  SOCIOS Y BECARIOS  25 / 100 · RESERVADO  MIEMBROS DE LA RE"
-    },
     "rack0": {
       "found": true,
       "rect": {
         "x": 165.8,
-        "y": 766.3,
+        "y": 517.3,
         "w": 144.7,
         "h": 271.3
       },
-      "top": 766.3,
-      "bottom": 1037.6,
+      "top": 517.3,
+      "bottom": 788.6,
       "left": 165.8,
       "right": 310.5,
-      "inViewport": false,
+      "inViewport": true,
       "opacity": "1",
       "display": "block",
       "visibility": "visible",
@@ -192,12 +174,12 @@
       "found": true,
       "rect": {
         "x": 365.6,
-        "y": 753.3,
+        "y": 504.3,
         "w": 102.5,
         "h": 190.9
       },
-      "top": 753.3,
-      "bottom": 944.2,
+      "top": 504.3,
+      "bottom": 695.2,
       "left": 365.6,
       "right": 468.1,
       "inViewport": true,
@@ -210,12 +192,12 @@
       "found": true,
       "rect": {
         "x": 477.2,
-        "y": 838.9,
+        "y": 589.9,
         "w": 78.8,
         "h": 160.8
       },
-      "top": 838.9,
-      "bottom": 999.7,
+      "top": 589.9,
+      "bottom": 750.7,
       "left": 477.2,
       "right": 556,
       "inViewport": true,
@@ -228,15 +210,15 @@
       "found": true,
       "rect": {
         "x": 64,
-        "y": 1092.1,
+        "y": 843.1,
         "w": 640,
         "h": 14.4
       },
-      "top": 1092.1,
-      "bottom": 1106.5,
+      "top": 843.1,
+      "bottom": 857.5,
       "left": 64,
       "right": 704,
-      "inViewport": false,
+      "inViewport": true,
       "opacity": "1",
       "display": "block",
       "visibility": "visible",
@@ -246,15 +228,15 @@
       "found": true,
       "rect": {
         "x": 57,
-        "y": 1120.5,
+        "y": 871.5,
         "w": 654,
         "h": 149
       },
-      "top": 1120.5,
-      "bottom": 1269.5,
+      "top": 871.5,
+      "bottom": 1020.5,
       "left": 57,
       "right": 711,
-      "inViewport": false,
+      "inViewport": true,
       "opacity": "1",
       "display": "grid",
       "visibility": "visible",
@@ -267,7 +249,7 @@
       "found": true,
       "rect": {
         "x": 62,
-        "y": 424.8,
+        "y": 175.8,
         "w": 120,
         "h": 40
       }
@@ -276,7 +258,7 @@
       "found": true,
       "rect": {
         "x": 188,
-        "y": 424.8,
+        "y": 175.8,
         "w": 88.2,
         "h": 40
       }
@@ -285,7 +267,7 @@
       "found": true,
       "rect": {
         "x": 64,
-        "y": 634.5,
+        "y": 385.5,
         "w": 640,
         "h": 472
       }
@@ -294,7 +276,7 @@
       "found": true,
       "rect": {
         "x": 57,
-        "y": -586.8,
+        "y": -835.8,
         "w": 654,
         "h": 309.2
       }
@@ -303,7 +285,7 @@
       "found": true,
       "rect": {
         "x": 194.8,
-        "y": 479.8,
+        "y": 230.8,
         "w": 220.2,
         "h": 44.4
       }
@@ -319,6 +301,6 @@
     "rack2",
     "caption"
   ],
-  "keyAllInViewport": false,
+  "keyAllInViewport": true,
   "captureError": null
 }

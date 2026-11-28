@@ -152,24 +152,6 @@
       "visibility": "visible",
       "text": "SISTEMA ILUSTRATIVO           TU NEGOCIO  50 / 100  SOCIOS Y BECARIOS  25 / 100 "
     },
-    "racks": {
-      "found": true,
-      "rect": {
-        "x": 40.2,
-        "y": 655.2,
-        "w": 408.5,
-        "h": 248.7
-      },
-      "top": 655.2,
-      "bottom": 903.9,
-      "left": 40.2,
-      "right": 448.6,
-      "inViewport": false,
-      "opacity": "1",
-      "display": "block",
-      "visibility": "visible",
-      "text": "TU NEGOCIO  50 / 100  SOCIOS Y BECARIOS  25 / 100 · RESERVADO  MIEMBROS DE LA RE"
-    },
     "rack0": {
       "found": true,
       "rect": {
@@ -261,9 +243,7 @@
       "text": "Llamadas En procesoEn proceso  WhatsApp En procesoEn espera  Documentos En esper"
     }
   },
-  "overlaps": [
-    "racks×caption (407x5px)"
-  ],
+  "overlaps": [],
   "interact": {
     "modoCompartido": {
       "found": true,

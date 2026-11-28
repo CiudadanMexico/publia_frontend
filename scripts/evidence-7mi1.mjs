@@ -64,6 +64,30 @@ const wheelTo = async (page, sel) => {
   return false;
 };
 
+/** Busca posición natural con todos los `sels` dentro del viewport (top ≥ navBottom). */
+const wheelToFit = async (page, sels) => {
+  for (let i = 0; i < 40; i++) {
+    const st = await page.evaluate((ss) => {
+      const navB = document.querySelector('.nav, header, [data-nav]')?.getBoundingClientRect().bottom ?? 0;
+      const rs = ss.map((sel) => document.querySelector(sel)?.getBoundingClientRect()).filter(Boolean);
+      if (!rs.length) return { ok: false, target: 300 };
+      const top = Math.min(...rs.map((r) => r.top));
+      const bottom = Math.max(...rs.map((r) => r.bottom));
+      const ok = top >= navB - 2 && bottom <= innerHeight && rs.every((r) => r.left >= -1 && r.right <= innerWidth + 1);
+      return { ok, target: (top + bottom) / 2 - innerHeight / 2, vh: innerHeight };
+    }, sels);
+    if (st.ok) return true;
+    const step = Math.max(-200, Math.min(200, st.target ?? 200));
+    await page.evaluate((d) => {
+      window.__publiaLastProgrammaticScroll = Date.now();
+      window.dispatchEvent(new WheelEvent('wheel', { deltaY: d, bubbles: true }));
+      window.scrollBy({ top: d * 0.8, behavior: 'instant' });
+    }, step);
+    await page.waitForTimeout(240);
+  }
+  return false;
+};
+
 const rectOf = (el) => {
   const b = el.getBoundingClientRect();
   return { x: +b.x.toFixed(1), y: +b.y.toFixed(1), w: +b.width.toFixed(1), h: +b.height.toFixed(1), top: +b.top.toFixed(1), bottom: +b.bottom.toFixed(1), left: +b.left.toFixed(1), right: +b.right.toFixed(1) };
@@ -76,8 +100,10 @@ const rectOf = (el) => {
  */
 const shoot = async (page, w, h, id, sceneSel, keySels, interactSels = [], extraMeta = {}, requireKeys = null) => {
   const req0 = requireKeys ?? (w >= 1024 ? Object.keys(keySels) : [Object.keys(keySels)[0]]);
-  const targetSel = keySels[req0[0]] ?? sceneSel; // el componente principal es el objetivo de scroll
-  const placed = await wheelTo(page, targetSel);
+  const reqSels = req0.map((k) => keySels[k]).filter(Boolean);
+  const targetSel = reqSels[0] ?? sceneSel; // el componente principal es el objetivo de scroll
+  let placed = await wheelTo(page, targetSel);
+  if (w >= 1024 && reqSels.length > 1) placed = (await wheelToFit(page, reqSels)) || placed; // escritorio: todos los esenciales a la vez
   await page.waitForTimeout(2600); // demos auto-cíclicas avanzan; modo housing asienta
   const meta = await page.evaluate(({ sceneSel, keySels, interactSels }) => {
     const nav = document.querySelector('.nav, header, [data-nav]');
