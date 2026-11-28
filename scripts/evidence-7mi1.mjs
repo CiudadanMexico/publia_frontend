@@ -75,7 +75,9 @@ const rectOf = (el) => {
  * interactSels: elementos interactivos a capturar recortados individualmente.
  */
 const shoot = async (page, w, h, id, sceneSel, keySels, interactSels = [], extraMeta = {}, requireKeys = null) => {
-  const placed = await wheelTo(page, sceneSel);
+  const req0 = requireKeys ?? (w >= 1024 ? Object.keys(keySels) : [Object.keys(keySels)[0]]);
+  const targetSel = keySels[req0[0]] ?? sceneSel; // el componente principal es el objetivo de scroll
+  const placed = await wheelTo(page, targetSel);
   await page.waitForTimeout(2600); // demos auto-cíclicas avanzan; modo housing asienta
   const meta = await page.evaluate(({ sceneSel, keySels, interactSels }) => {
     const nav = document.querySelector('.nav, header, [data-nav]');
@@ -210,7 +212,7 @@ for (const [w, h] of VIEWPORTS) {
     reserved: document.querySelectorAll('#escena-e22 [data-hslot="1"].is-reserved, #escena-e22 [data-hslot="2"].is-reserved').length,
   }));
   await shoot(page, w, h, 'E22-compartido', '#escena-e22',
-    { title: '.housing7__title', grid: '.housing7__grid', left: '.housing7__left', table: '.housing7__table', cols: '.housing7__cols', right: '.housing7__right', stage: '.housing7__stage', racks: '[data-housing-hardware]', rack0: '[data-housing-rack="0"]', rack1: '[data-housing-rack="1"]', rack2: '[data-housing-rack="2"]', caption: '[data-housing-caption]', office: '.housing7__office' },
+    { title: '.housing7__title', grid: '.housing7__grid', left: '.housing7__left', table: '.housing7__table', cols: '.housing7__cols', right: '.housing7__right', stage: '.housing7__stage', rack0: '[data-housing-rack="0"]', rack1: '[data-housing-rack="1"]', rack2: '[data-housing-rack="2"]', caption: '[data-housing-caption]', office: '.housing7__office' },
     { modoCompartido: '[data-housing-mode="compartido"]', modoPrivado: '[data-housing-mode="privado"]', stage: '.housing7__stage', tabla: '.housing7__table', cta: '[data-housing-cta]' },
     { expectedTitle: '¿Cómo quieres repartir tu capacidad?', interaction: e22state, housing: 'compartido 50/25/25' },
     ['stage', 'rack0', 'rack1', 'rack2', 'caption']);

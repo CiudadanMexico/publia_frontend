@@ -1,0 +1,244 @@
+{
+  "viewport": [
+    390,
+    844
+  ],
+  "scene": "E30",
+  "placed": false,
+  "expectedTitle": "Vamos a conocernos",
+  "interaction": {
+    "formsHome": 1,
+    "waFormsHome": 1,
+    "waSubmitsHome": 1,
+    "h2": [
+      "Vamos a conocernos."
+    ],
+    "ctaCol": "1 / -1",
+    "formCol": "1 / -1"
+  },
+  "note": "único bloque de cierre; 2 col en escritorio",
+  "found": true,
+  "visible": true,
+  "opacity": "1",
+  "sceneRect": {
+    "x": 0,
+    "y": -800.3,
+    "w": 390,
+    "h": 2432.1
+  },
+  "navBottom": 61,
+  "vh": 844,
+  "vw": 390,
+  "key": {
+    "cta": {
+      "found": true,
+      "rect": {
+        "x": 20,
+        "y": -688.3,
+        "w": 350,
+        "h": 762
+      },
+      "top": -688.3,
+      "bottom": 73.7,
+      "left": 20,
+      "right": 370,
+      "inViewport": false,
+      "opacity": "1",
+      "display": "grid",
+      "visibility": "visible",
+      "text": "Conversión Vamos a conocernos. Cuéntanos qué hace tu negocio y qué te gustaría m"
+    },
+    "intro": {
+      "found": true,
+      "rect": {
+        "x": 45,
+        "y": -663.3,
+        "w": 300,
+        "h": 286.7
+      },
+      "top": -663.3,
+      "bottom": -376.5,
+      "left": 45,
+      "right": 345,
+      "inViewport": false,
+      "opacity": "1",
+      "display": "block",
+      "visibility": "visible",
+      "text": "Conversión Vamos a conocernos. Cuéntanos qué hace tu negocio y qué te gustaría m"
+    },
+    "mail": {
+      "found": true,
+      "rect": {
+        "x": 45,
+        "y": -334.5,
+        "w": 300,
+        "h": 48.6
+      },
+      "top": -334.5,
+      "bottom": -285.9,
+      "left": 45,
+      "right": 345,
+      "inViewport": false,
+      "opacity": "1",
+      "display": "block",
+      "visibility": "visible",
+      "text": "¿Prefieres correo? Escríbenos a hola@publia.mx"
+    },
+    "cards": {
+      "found": true,
+      "rect": {
+        "x": 45,
+        "y": -180.9,
+        "w": 300,
+        "h": 229.6
+      },
+      "top": -180.9,
+      "bottom": 48.7,
+      "left": 45,
+      "right": 345,
+      "inViewport": false,
+      "opacity": "1",
+      "display": "block",
+      "visibility": "visible",
+      "text": "Explora más soluciones     Inteligencia artificial   IA dentro de tus procesos, "
+    },
+    "form": {
+      "found": true,
+      "rect": {
+        "x": 20,
+        "y": 97.7,
+        "w": 350,
+        "h": 527.9
+      },
+      "top": 97.7,
+      "bottom": 625.6,
+      "left": 20,
+      "right": 370,
+      "inViewport": true,
+      "opacity": "1",
+      "display": "grid",
+      "visibility": "visible",
+      "text": "Tu nombre *  0/100   Nombre de tu negocio  0/150   ¿Qué quieres resolver? *  0/1"
+    },
+    "nombre": {
+      "found": true,
+      "rect": {
+        "x": 41,
+        "y": 147.8,
+        "w": 308,
+        "h": 48
+      },
+      "top": 147.8,
+      "bottom": 195.8,
+      "left": 41,
+      "right": 349,
+      "inViewport": true,
+      "opacity": "1",
+      "display": "block",
+      "visibility": "visible",
+      "text": ""
+    },
+    "necesidad": {
+      "found": true,
+      "rect": {
+        "x": 41,
+        "y": 378.7,
+        "w": 308,
+        "h": 83
+      },
+      "top": 378.7,
+      "bottom": 461.7,
+      "left": 41,
+      "right": 349,
+      "inViewport": true,
+      "opacity": "1",
+      "display": "block",
+      "visibility": "visible",
+      "text": ""
+    },
+    "submit": {
+      "found": true,
+      "rect": {
+        "x": 41,
+        "y": 500.1,
+        "w": 302.8,
+        "h": 55.6
+      },
+      "top": 500.1,
+      "bottom": 555.7,
+      "left": 41,
+      "right": 343.8,
+      "inViewport": true,
+      "opacity": "1",
+      "display": "flex",
+      "visibility": "visible",
+      "text": "Continuar por WhatsApp ↗"
+    },
+    "knowledge": {
+      "found": true,
+      "rect": {
+        "x": 20,
+        "y": 665.6,
+        "w": 350,
+        "h": 854.2
+      },
+      "top": 665.6,
+      "bottom": 1519.9,
+      "left": 20,
+      "right": 370,
+      "inViewport": false,
+      "opacity": "1",
+      "display": "grid",
+      "visibility": "visible",
+      "text": "Conocimiento para llevarlo a la práctica.  Los listados de abajo son el espacio "
+    }
+  },
+  "overlaps": [],
+  "interact": {
+    "form": {
+      "found": true,
+      "rect": {
+        "x": 20,
+        "y": 97.7,
+        "w": 350,
+        "h": 527.9
+      }
+    },
+    "submit": {
+      "found": true,
+      "rect": {
+        "x": 41,
+        "y": 500.1,
+        "w": 302.8,
+        "h": 55.6
+      }
+    },
+    "mail": {
+      "found": true,
+      "rect": {
+        "x": 45,
+        "y": -334.5,
+        "w": 300,
+        "h": 48.6
+      }
+    },
+    "nombre": {
+      "found": true,
+      "rect": {
+        "x": 41,
+        "y": 147.8,
+        "w": 308,
+        "h": 48
+      }
+    }
+  },
+  "loadState": "ready",
+  "route": "efficiency",
+  "act": "efficiency",
+  "requiredKeys": [
+    "form",
+    "submit"
+  ],
+  "keyAllInViewport": true,
+  "captureError": null
+}

@@ -1,0 +1,383 @@
+{
+  "viewport": [
+    768,
+    1024
+  ],
+  "scene": "E11",
+  "placed": false,
+  "expectedTitle": "Persona real",
+  "interaction": {
+    "running": "none",
+    "activeStage": "",
+    "kind": "ATENCIÓN"
+  },
+  "note": "auto-ciclo 1→2→3→4→1, 12 columnas, iconos SVG",
+  "found": true,
+  "visible": true,
+  "opacity": "1",
+  "sceneRect": {
+    "x": 0,
+    "y": 157,
+    "w": 768,
+    "h": 1273.1
+  },
+  "navBottom": 61,
+  "vh": 1024,
+  "vw": 768,
+  "key": {
+    "title": {
+      "found": true,
+      "rect": {
+        "x": 32,
+        "y": 303.8,
+        "w": 704,
+        "h": 43.4
+      },
+      "top": 303.8,
+      "bottom": 347.3,
+      "left": 32,
+      "right": 736,
+      "inViewport": true,
+      "opacity": "1",
+      "display": "block",
+      "visibility": "visible",
+      "text": "Persona real, criterio real."
+    },
+    "eyebrow": {
+      "found": true,
+      "rect": {
+        "x": 32,
+        "y": 269,
+        "w": 568.5,
+        "h": 34.8
+      },
+      "top": 269,
+      "bottom": 303.8,
+      "left": 32,
+      "right": 600.5,
+      "inViewport": true,
+      "opacity": "1",
+      "display": "block",
+      "visibility": "visible",
+      "text": "NO TODO SE RESUELVE CON UN BOT"
+    },
+    "lead": {
+      "found": true,
+      "rect": {
+        "x": 32,
+        "y": 363.3,
+        "w": 603.6,
+        "h": 99
+      },
+      "top": 363.3,
+      "bottom": 462.3,
+      "left": 32,
+      "right": 635.6,
+      "inViewport": true,
+      "opacity": "1",
+      "display": "block",
+      "visibility": "visible",
+      "text": "Combina la capacidad de la IA con personas que entienden el contexto, revisan de"
+    },
+    "cta": {
+      "found": true,
+      "rect": {
+        "x": 32,
+        "y": 542.9,
+        "w": 366.5,
+        "h": 55.6
+      },
+      "top": 542.9,
+      "bottom": 598.5,
+      "left": 32,
+      "right": 398.5,
+      "inViewport": true,
+      "opacity": "1",
+      "display": "inline-flex",
+      "visibility": "visible",
+      "text": "Ver opciones de apoyo humano ↗"
+    },
+    "controls": {
+      "found": true,
+      "rect": {
+        "x": 32,
+        "y": 622.5,
+        "w": 704,
+        "h": 118.5
+      },
+      "top": 622.5,
+      "bottom": 740.9,
+      "left": 32,
+      "right": 736,
+      "inViewport": true,
+      "opacity": "1",
+      "display": "flex",
+      "visibility": "visible",
+      "text": "CASO EN DEMOSTRACIÓN ↘   ATENCIÓN  CREATIVIDAD  SOPORTE    Detener animación  De"
+    },
+    "cases": {
+      "found": true,
+      "rect": {
+        "x": 32,
+        "y": 650.5,
+        "w": 478.3,
+        "h": 42.5
+      },
+      "top": 650.5,
+      "bottom": 692.9,
+      "left": 32,
+      "right": 510.3,
+      "inViewport": true,
+      "opacity": "1",
+      "display": "flex",
+      "visibility": "visible",
+      "text": "ATENCIÓN  CREATIVIDAD  SOPORTE"
+    },
+    "motion": {
+      "found": true,
+      "rect": {
+        "x": 526.3,
+        "y": 651.7,
+        "w": 187.3,
+        "h": 40
+      },
+      "top": 651.7,
+      "bottom": 691.7,
+      "left": 526.3,
+      "right": 713.5,
+      "inViewport": true,
+      "opacity": "1",
+      "display": "flex",
+      "visibility": "visible",
+      "text": "Detener animación"
+    },
+    "visual": {
+      "found": true,
+      "rect": {
+        "x": 32,
+        "y": 760.1,
+        "w": 704,
+        "h": 340
+      },
+      "top": 760.1,
+      "bottom": 1100.1,
+      "left": 32,
+      "right": 736,
+      "inViewport": false,
+      "opacity": "1",
+      "display": "block",
+      "visibility": "visible",
+      "text": "01 / NECESIDAD Una consulta llegó «¿Puedo cambiar la dirección de entrega?»    A"
+    },
+    "source": {
+      "found": true,
+      "rect": {
+        "x": 54,
+        "y": 855.1,
+        "w": 133.4,
+        "h": 150.1
+      },
+      "top": 855.1,
+      "bottom": 1005.1,
+      "left": 54,
+      "right": 187.4,
+      "inViewport": true,
+      "opacity": "1",
+      "display": "block",
+      "visibility": "visible",
+      "text": "01 / NECESIDAD Una consulta llegó «¿Puedo cambiar la dirección de entrega?»"
+    },
+    "ai": {
+      "found": true,
+      "rect": {
+        "x": 352,
+        "y": 898.1,
+        "w": 64,
+        "h": 64
+      },
+      "top": 898.1,
+      "bottom": 962.1,
+      "left": 352,
+      "right": 416,
+      "inViewport": true,
+      "opacity": "1",
+      "display": "grid",
+      "visibility": "visible",
+      "text": "AGENTE PUBLIAReconoce la solicitud"
+    },
+    "human": {
+      "found": true,
+      "rect": {
+        "x": 531.4,
+        "y": 850.3,
+        "w": 182.5,
+        "h": 159.7
+      },
+      "top": 850.3,
+      "bottom": 1009.9,
+      "left": 531.4,
+      "right": 714,
+      "inViewport": true,
+      "opacity": "1",
+      "display": "flex",
+      "visibility": "visible",
+      "text": "PERSONA REAL, CRITERIO REAL Mar, atención humana Comprueba el caso antes de conf"
+    },
+    "portrait": {
+      "found": true,
+      "rect": {
+        "x": 540.4,
+        "y": 904.8,
+        "w": 44,
+        "h": 50.6
+      },
+      "top": 904.8,
+      "bottom": 955.4,
+      "left": 540.4,
+      "right": 584.4,
+      "inViewport": true,
+      "opacity": "1",
+      "display": "block",
+      "visibility": "visible",
+      "text": ""
+    },
+    "work": {
+      "found": true,
+      "rect": {
+        "x": 54,
+        "y": 1008.1,
+        "w": 169.6,
+        "h": 74.1
+      },
+      "top": 1008.1,
+      "bottom": 1082.2,
+      "left": 54,
+      "right": 223.7,
+      "inViewport": false,
+      "opacity": "1",
+      "display": "block",
+      "visibility": "visible",
+      "text": "EN PROCESO  Revisión humana en curso"
+    },
+    "flow": {
+      "found": true,
+      "rect": {
+        "x": 32,
+        "y": 1114.5,
+        "w": 704,
+        "h": 203.6
+      },
+      "top": 1114.5,
+      "bottom": 1318.1,
+      "left": 32,
+      "right": 736,
+      "inViewport": false,
+      "opacity": "1",
+      "display": "grid",
+      "visibility": "visible",
+      "text": "UNA SOLICITUD. VARIAS CAPACIDADES. ATENCIÓN    01 Consulta recibida  02 IA organ"
+    },
+    "steps": {
+      "found": true,
+      "rect": {
+        "x": 48,
+        "y": 1154.5,
+        "w": 672,
+        "h": 79.6
+      },
+      "top": 1154.5,
+      "bottom": 1234.1,
+      "left": 48,
+      "right": 720,
+      "inViewport": false,
+      "opacity": "1",
+      "display": "grid",
+      "visibility": "visible",
+      "text": "01 Consulta recibida  02 IA organiza  03 Revisamos juntos  04 Seguimiento listo"
+    },
+    "output": {
+      "found": true,
+      "rect": {
+        "x": 48,
+        "y": 1242.9,
+        "w": 672,
+        "h": 62.4
+      },
+      "top": 1242.9,
+      "bottom": 1305.3,
+      "left": 48,
+      "right": 720,
+      "inViewport": false,
+      "opacity": "1",
+      "display": "grid",
+      "visibility": "visible",
+      "text": "Revisamos juntos Mar verifica qué cambios son posibles y decide la respuesta."
+    }
+  },
+  "overlaps": [],
+  "interact": {
+    "caso1": {
+      "found": true,
+      "rect": {
+        "x": 32,
+        "y": 650.5,
+        "w": 147.1,
+        "h": 42.5
+      }
+    },
+    "caso2": {
+      "found": true,
+      "rect": {
+        "x": 186.3,
+        "y": 650.5,
+        "w": 176.9,
+        "h": 42.5
+      }
+    },
+    "caso3": {
+      "found": true,
+      "rect": {
+        "x": 370.5,
+        "y": 650.5,
+        "w": 139.8,
+        "h": 42.5
+      }
+    },
+    "motion": {
+      "found": true,
+      "rect": {
+        "x": 526.3,
+        "y": 651.7,
+        "w": 187.3,
+        "h": 40
+      }
+    },
+    "visual": {
+      "found": true,
+      "rect": {
+        "x": 32,
+        "y": 760.1,
+        "w": 704,
+        "h": 340
+      }
+    },
+    "panel": {
+      "found": true,
+      "rect": {
+        "x": 32,
+        "y": 1114.5,
+        "w": 704,
+        "h": 203.6
+      }
+    }
+  },
+  "loadState": "ready",
+  "route": "efficiency",
+  "act": "efficiency",
+  "requiredKeys": [
+    "visual",
+    "flow"
+  ],
+  "keyAllInViewport": false,
+  "captureError": null
+}
