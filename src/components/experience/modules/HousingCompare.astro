@@ -126,8 +126,8 @@ const rackDefs = [
           ))}
         </div>
         <img src="/assets/a08/A08_nucleo.svg" alt="" class="housing7__centerbrand" aria-hidden="true" />
-        <span class="housing7__caption" data-housing-caption>COMPARTIDO · 50/25/25</span>
       </div>
+      <span class="housing7__caption" data-housing-caption>COMPARTIDO · 50/25/25</span>
 
       <div class="housing7__office" aria-label="Estado de las tareas">
         {e.stations.map((s, i) => (
@@ -223,14 +223,14 @@ const rackDefs = [
   .housing7__rack-foot { display: block; color: #beeefa; opacity: 0.85; font-size: clamp(8px, 1.1cqw, 10px); letter-spacing: 0.11em; margin-top: 0.8cqw; font-weight: 700; white-space: nowrap; }
   .housing7__rack[data-housing-rack='0'] { z-index: 3; }
   .housing7__rack[data-housing-rack='1'], .housing7__rack[data-housing-rack='2'] { z-index: 2; }
-  .housing7__stage[data-mode='compartido'] .housing7__rack[data-housing-rack='0'] { --placement: translate3d(-20.5cqw, -0.3cqw, 110px) rotateY(-11deg); }
-  .housing7__stage[data-mode='compartido'] .housing7__rack[data-housing-rack='1'] { --placement: translate3d(5.5cqw, -7.3cqw, -60px) rotateY(13deg) scale(0.83); }
-  .housing7__stage[data-mode='compartido'] .housing7__rack[data-housing-rack='2'] { --placement: translate3d(23cqw, 4.8cqw, -110px) rotateY(22deg) scale(0.73); }
+  .housing7__stage[data-mode='compartido'] .housing7__rack[data-housing-rack='0'] { --placement: translate3d(-24cqw, -0.3cqw, 110px) rotateY(-11deg); }
+  .housing7__stage[data-mode='compartido'] .housing7__rack[data-housing-rack='1'] { --placement: translate3d(7cqw, -7.3cqw, -60px) rotateY(13deg) scale(0.83); }
+  .housing7__stage[data-mode='compartido'] .housing7__rack[data-housing-rack='2'] { --placement: translate3d(26cqw, 4.8cqw, -110px) rotateY(22deg) scale(0.73); }
   .housing7__stage[data-mode='privado'] .housing7__rack[data-housing-rack='0'] { --placement: translate3d(0cqw, -3.3cqw, 135px) rotateY(-3deg) scale(1.18); }
   .housing7__stage[data-mode='privado'] .housing7__rack[data-housing-rack='1'] { --placement: translate3d(-33cqw, 7.5cqw, -150px) scale(0.52); opacity: 0.16; }
   .housing7__stage[data-mode='privado'] .housing7__rack[data-housing-rack='2'] { --placement: translate3d(33cqw, 7.5cqw, -150px) scale(0.52); opacity: 0.16; }
   .housing7__centerbrand { position: absolute; top: 13%; left: 50%; width: 13.2cqw; min-width: 56px; transform: translateX(-50%); filter: drop-shadow(0 0 28px #ffc34f96); pointer-events: none; }
-  .housing7__caption { position: absolute; bottom: 0; left: 0; right: 0; text-align: center; letter-spacing: 0.16em; font-size: clamp(9px, 1.3cqw, 11px); color: #90e2ff; font-weight: 900; }
+  .housing7__caption { display: block; text-align: center; letter-spacing: 0.16em; font-size: clamp(9px, 3cqw, 11px); color: #90e2ff; font-weight: 900; margin-top: 8px; }
   .housing7__service-light { position: absolute; right: 3%; top: 8%; font-size: clamp(9px, 1.4cqw, 12px); color: #6df2df; letter-spacing: 0.14em; font-weight: 800; }
   .housing7__service-light::before { content: ''; display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 7px; background: #6df2df; box-shadow: 0 0 13px #6df2df; }
 

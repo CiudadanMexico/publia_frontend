@@ -4,7 +4,7 @@
     844
   ],
   "scene": "E22-privado",
-  "placed": false,
+  "placed": true,
   "expectedTitle": "¿Cómo quieres repartir tu capacidad?",
   "interaction": {
     "mode": "privado",
@@ -17,9 +17,9 @@
   "opacity": "1",
   "sceneRect": {
     "x": 0,
-    "y": -1682.8,
+    "y": -2162.8,
     "w": 390,
-    "h": 3510.5
+    "h": 3437.6
   },
   "navBottom": 61,
   "vh": 844,
@@ -29,12 +29,12 @@
       "found": true,
       "rect": {
         "x": 20,
-        "y": -1538.8,
+        "y": -2018.8,
         "w": 350,
         "h": 116.6
       },
-      "top": -1538.8,
-      "bottom": -1422.2,
+      "top": -2018.8,
+      "bottom": -1902.2,
       "left": 20,
       "right": 370,
       "inViewport": false,
@@ -47,15 +47,15 @@
       "found": true,
       "rect": {
         "x": 41,
-        "y": 731.7,
-        "w": 406.8,
-        "h": 300
+        "y": 251.7,
+        "w": 308,
+        "h": 227.1
       },
-      "top": 731.7,
-      "bottom": 1031.7,
+      "top": 251.7,
+      "bottom": 478.8,
       "left": 41,
-      "right": 447.8,
-      "inViewport": false,
+      "right": 349,
+      "inViewport": true,
       "opacity": "1",
       "display": "block",
       "visibility": "visible",
@@ -64,16 +64,16 @@
     "rack0": {
       "found": true,
       "rect": {
-        "x": 179.4,
-        "y": 774.3,
+        "x": 130,
+        "y": 257,
         "w": 130.4,
         "h": 232.2
       },
-      "top": 774.3,
-      "bottom": 1006.4,
-      "left": 179.4,
-      "right": 309.8,
-      "inViewport": false,
+      "top": 257,
+      "bottom": 489.1,
+      "left": 130,
+      "right": 260.4,
+      "inViewport": true,
       "opacity": "1",
       "display": "block",
       "visibility": "visible",
@@ -83,15 +83,15 @@
       "found": true,
       "rect": {
         "x": 41,
-        "y": 1017.3,
-        "w": 406.8,
+        "y": 464.5,
+        "w": 308,
         "h": 14.4
       },
-      "top": 1017.3,
-      "bottom": 1031.7,
+      "top": 464.5,
+      "bottom": 478.8,
       "left": 41,
-      "right": 447.8,
-      "inViewport": false,
+      "right": 349,
+      "inViewport": true,
       "opacity": "1",
       "display": "block",
       "visibility": "visible",
@@ -101,12 +101,12 @@
       "found": true,
       "rect": {
         "x": 41,
-        "y": -573,
+        "y": -1053,
         "w": 308,
         "h": 973.2
       },
-      "top": -573,
-      "bottom": 400.2,
+      "top": -1053,
+      "bottom": -79.8,
       "left": 41,
       "right": 349,
       "inViewport": false,
@@ -116,22 +116,24 @@
       "text": "Compartido 50 / 100  Capacidad reservada para tu negocio50 Capacidad destinada a"
     }
   },
-  "overlaps": [],
+  "overlaps": [
+    "rack0×caption (130x14px)"
+  ],
   "interact": {
     "stage": {
       "found": true,
       "rect": {
         "x": 41,
-        "y": 731.7,
-        "w": 406.8,
-        "h": 300
+        "y": 251.7,
+        "w": 308,
+        "h": 227.1
       }
     },
     "modoPrivado": {
       "found": true,
       "rect": {
         "x": 172,
-        "y": 425.2,
+        "y": -54.8,
         "w": 88.2,
         "h": 40
       }
@@ -145,6 +147,6 @@
     "rack0",
     "caption"
   ],
-  "keyAllInViewport": false,
+  "keyAllInViewport": true,
   "captureError": null
 }

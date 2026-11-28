@@ -103,7 +103,7 @@ const shoot = async (page, w, h, id, sceneSel, keySels, interactSels = [], extra
   const reqSels = req0.map((k) => keySels[k]).filter(Boolean);
   const targetSel = reqSels[0] ?? sceneSel; // el componente principal es el objetivo de scroll
   let placed = await wheelTo(page, targetSel);
-  if (w >= 1024 && reqSels.length > 1) placed = (await wheelToFit(page, reqSels)) || placed; // escritorio: todos los esenciales a la vez
+  if (reqSels.length > 1) placed = (await wheelToFit(page, reqSels)) || placed; // todos los esenciales a la vez cuando cabe
   await page.waitForTimeout(2600); // demos auto-cíclicas avanzan; modo housing asienta
   const meta = await page.evaluate(({ sceneSel, keySels, interactSels }) => {
     const nav = document.querySelector('.nav, header, [data-nav]');

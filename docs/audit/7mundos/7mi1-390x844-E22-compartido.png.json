@@ -4,7 +4,7 @@
     844
   ],
   "scene": "E22-compartido",
-  "placed": false,
+  "placed": true,
   "expectedTitle": "¿Cómo quieres repartir tu capacidad?",
   "interaction": {
     "mode": "compartido",
@@ -18,9 +18,9 @@
   "opacity": "1",
   "sceneRect": {
     "x": 0,
-    "y": -2344.8,
+    "y": -1864.8,
     "w": 390,
-    "h": 3510.5
+    "h": 3437.6
   },
   "navBottom": 61,
   "vh": 844,
@@ -30,12 +30,12 @@
       "found": true,
       "rect": {
         "x": 20,
-        "y": -2200.8,
+        "y": -1720.8,
         "w": 350,
         "h": 116.6
       },
-      "top": -2200.8,
-      "bottom": -2084.2,
+      "top": -1720.8,
+      "bottom": -1604.2,
       "left": 20,
       "right": 370,
       "inViewport": false,
@@ -48,12 +48,12 @@
       "found": true,
       "rect": {
         "x": 20,
-        "y": -1721.7,
+        "y": -1241.7,
         "w": 350,
-        "h": 2397.2
+        "h": 2324.4
       },
-      "top": -1721.7,
-      "bottom": 675.6,
+      "top": -1241.7,
+      "bottom": 1082.7,
       "left": 20,
       "right": 370,
       "inViewport": false,
@@ -66,12 +66,12 @@
       "found": true,
       "rect": {
         "x": 20,
-        "y": -1721.7,
+        "y": -1241.7,
         "w": 350,
         "h": 1750.4
       },
-      "top": -1721.7,
-      "bottom": 28.7,
+      "top": -1241.7,
+      "bottom": 508.7,
       "left": 20,
       "right": 370,
       "inViewport": false,
@@ -84,12 +84,12 @@
       "found": true,
       "rect": {
         "x": 41,
-        "y": -1621.5,
+        "y": -1141.5,
         "w": 447.7,
         "h": 338.5
       },
-      "top": -1621.5,
-      "bottom": -1283,
+      "top": -1141.5,
+      "bottom": -803,
       "left": 41,
       "right": 488.7,
       "inViewport": false,
@@ -102,12 +102,12 @@
       "found": true,
       "rect": {
         "x": 41,
-        "y": -1235,
+        "y": -755,
         "w": 308,
         "h": 973.2
       },
-      "top": -1235,
-      "bottom": -261.8,
+      "top": -755,
+      "bottom": 218.2,
       "left": 41,
       "right": 349,
       "inViewport": false,
@@ -120,12 +120,12 @@
       "found": true,
       "rect": {
         "x": 20,
-        "y": 48.7,
+        "y": 528.7,
         "w": 350,
-        "h": 626.9
+        "h": 554
       },
-      "top": 48.7,
-      "bottom": 675.6,
+      "top": 528.7,
+      "bottom": 1082.7,
       "left": 20,
       "right": 370,
       "inViewport": false,
@@ -138,15 +138,15 @@
       "found": true,
       "rect": {
         "x": 41,
-        "y": 69.7,
-        "w": 406.8,
-        "h": 300
+        "y": 549.7,
+        "w": 308,
+        "h": 227.1
       },
-      "top": 69.7,
-      "bottom": 369.7,
+      "top": 549.7,
+      "bottom": 776.8,
       "left": 41,
-      "right": 447.8,
-      "inViewport": false,
+      "right": 349,
+      "inViewport": true,
       "opacity": "1",
       "display": "block",
       "visibility": "visible",
@@ -155,15 +155,15 @@
     "rack0": {
       "found": true,
       "rect": {
-        "x": 99.6,
-        "y": 145,
-        "w": 104,
-        "h": 192.6
+        "x": 72.6,
+        "y": 584.4,
+        "w": 104.3,
+        "h": 192.7
       },
-      "top": 145,
-      "bottom": 337.6,
-      "left": 99.6,
-      "right": 203.6,
+      "top": 584.4,
+      "bottom": 777,
+      "left": 72.6,
+      "right": 177,
       "inViewport": true,
       "opacity": "1",
       "display": "block",
@@ -173,15 +173,15 @@
     "rack1": {
       "found": true,
       "rect": {
-        "x": 228.6,
-        "y": 137.5,
-        "w": 73.3,
-        "h": 135.5
+        "x": 174.1,
+        "y": 584.2,
+        "w": 73.4,
+        "h": 135.4
       },
-      "top": 137.5,
-      "bottom": 273,
-      "left": 228.6,
-      "right": 302,
+      "top": 584.2,
+      "bottom": 719.6,
+      "left": 174.1,
+      "right": 247.5,
       "inViewport": true,
       "opacity": "1",
       "display": "block",
@@ -191,15 +191,15 @@
     "rack2": {
       "found": true,
       "rect": {
-        "x": 300.1,
-        "y": 192.2,
-        "w": 57.2,
-        "h": 114.3
+        "x": 230,
+        "y": 628,
+        "w": 57.6,
+        "h": 114.1
       },
-      "top": 192.2,
-      "bottom": 306.5,
-      "left": 300.1,
-      "right": 357.3,
+      "top": 628,
+      "bottom": 742.1,
+      "left": 230,
+      "right": 287.6,
       "inViewport": true,
       "opacity": "1",
       "display": "block",
@@ -210,15 +210,15 @@
       "found": true,
       "rect": {
         "x": 41,
-        "y": 355.3,
-        "w": 406.8,
+        "y": 762.5,
+        "w": 308,
         "h": 14.4
       },
-      "top": 355.3,
-      "bottom": 369.7,
+      "top": 762.5,
+      "bottom": 776.8,
       "left": 41,
-      "right": 447.8,
-      "inViewport": false,
+      "right": 349,
+      "inViewport": true,
       "opacity": "1",
       "display": "block",
       "visibility": "visible",
@@ -228,14 +228,14 @@
       "found": true,
       "rect": {
         "x": 41,
-        "y": 383.7,
-        "w": 406.8,
+        "y": 790.8,
+        "w": 308,
         "h": 270.9
       },
-      "top": 383.7,
-      "bottom": 654.6,
+      "top": 790.8,
+      "bottom": 1061.7,
       "left": 41,
-      "right": 447.8,
+      "right": 349,
       "inViewport": false,
       "opacity": "1",
       "display": "grid",
@@ -243,13 +243,16 @@
       "text": "Llamadas En procesoEn proceso  WhatsApp En procesoEn espera  Documentos En esper"
     }
   },
-  "overlaps": [],
+  "overlaps": [
+    "rack0×caption (104x14px)",
+    "rack1×rack2 (18x92px)"
+  ],
   "interact": {
     "modoCompartido": {
       "found": true,
       "rect": {
         "x": 46,
-        "y": -236.8,
+        "y": 243.2,
         "w": 120,
         "h": 40
       }
@@ -258,7 +261,7 @@
       "found": true,
       "rect": {
         "x": 172,
-        "y": -236.8,
+        "y": 243.2,
         "w": 88.2,
         "h": 40
       }
@@ -267,16 +270,16 @@
       "found": true,
       "rect": {
         "x": 41,
-        "y": 69.7,
-        "w": 406.8,
-        "h": 300
+        "y": 549.7,
+        "w": 308,
+        "h": 227.1
       }
     },
     "tabla": {
       "found": true,
       "rect": {
         "x": 41,
-        "y": -1621.5,
+        "y": -1141.5,
         "w": 447.7,
         "h": 338.5
       }
@@ -285,7 +288,7 @@
       "found": true,
       "rect": {
         "x": 41,
-        "y": -73,
+        "y": 407,
         "w": 220.2,
         "h": 44.4
       }
@@ -301,6 +304,6 @@
     "rack2",
     "caption"
   ],
-  "keyAllInViewport": false,
+  "keyAllInViewport": true,
   "captureError": null
 }
