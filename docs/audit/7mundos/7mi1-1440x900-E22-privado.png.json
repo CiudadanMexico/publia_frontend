@@ -1,0 +1,150 @@
+{
+  "viewport": [
+    1440,
+    900
+  ],
+  "scene": "E22-privado",
+  "placed": true,
+  "expectedTitle": "¿Cómo quieres repartir tu capacidad?",
+  "interaction": {
+    "mode": "privado",
+    "caption": "PRIVADO · 100% TU OPERACIÓN",
+    "lit0": 9
+  },
+  "housing": "privado 100%",
+  "found": true,
+  "visible": true,
+  "opacity": "1",
+  "sceneRect": {
+    "x": 0,
+    "y": -540.4,
+    "w": 1440,
+    "h": 2088.9
+  },
+  "navBottom": 61,
+  "vh": 900,
+  "vw": 1440,
+  "key": {
+    "title": {
+      "found": true,
+      "rect": {
+        "x": 80,
+        "y": -396.5,
+        "w": 681.1,
+        "h": 195.9
+      },
+      "top": -396.5,
+      "bottom": -200.5,
+      "left": 80,
+      "right": 761.1,
+      "inViewport": false,
+      "opacity": "1",
+      "display": "block",
+      "visibility": "visible",
+      "text": "¿Cómo quieres repartir tu capacidad?"
+    },
+    "stage": {
+      "found": true,
+      "rect": {
+        "x": 876.3,
+        "y": 69.7,
+        "w": 450.7,
+        "h": 332.4
+      },
+      "top": 69.7,
+      "bottom": 402.1,
+      "left": 876.3,
+      "right": 1327,
+      "inViewport": true,
+      "opacity": "1",
+      "display": "block",
+      "visibility": "visible",
+      "text": "SISTEMA ILUSTRATIVO           TU NEGOCIO  100 / 100  SOCIOS Y BECARIOS    MIEMBR"
+    },
+    "rack0": {
+      "found": true,
+      "rect": {
+        "x": 1036.7,
+        "y": 128.8,
+        "w": 130.4,
+        "h": 232.2
+      },
+      "top": 128.8,
+      "bottom": 361,
+      "left": 1036.7,
+      "right": 1167.1,
+      "inViewport": true,
+      "opacity": "1",
+      "display": "block",
+      "visibility": "visible",
+      "text": "TU NEGOCIO  100 / 100"
+    },
+    "caption": {
+      "found": true,
+      "rect": {
+        "x": 876.3,
+        "y": 387.7,
+        "w": 450.7,
+        "h": 14.4
+      },
+      "top": 387.7,
+      "bottom": 402.1,
+      "left": 876.3,
+      "right": 1327,
+      "inViewport": true,
+      "opacity": "1",
+      "display": "block",
+      "visibility": "visible",
+      "text": "PRIVADO · 100% TU OPERACIÓN"
+    },
+    "cols": {
+      "found": true,
+      "rect": {
+        "x": 113,
+        "y": 483,
+        "w": 657.3,
+        "h": 500.6
+      },
+      "top": 483,
+      "bottom": 983.6,
+      "left": 113,
+      "right": 770.3,
+      "inViewport": false,
+      "opacity": "1",
+      "display": "grid",
+      "visibility": "visible",
+      "text": "Compartido 50 / 100  Capacidad reservada para tu negocio50 Capacidad destinada a"
+    }
+  },
+  "overlaps": [],
+  "interact": {
+    "stage": {
+      "found": true,
+      "rect": {
+        "x": 876.3,
+        "y": 69.7,
+        "w": 450.7,
+        "h": 332.4
+      }
+    },
+    "modoPrivado": {
+      "found": true,
+      "rect": {
+        "x": 244,
+        "y": 1008.6,
+        "w": 88.2,
+        "h": 40
+      }
+    }
+  },
+  "loadState": "ready",
+  "route": "efficiency",
+  "act": "efficiency",
+  "requiredKeys": [
+    "stage",
+    "rack0",
+    "caption"
+  ],
+  "keyAllInViewport": true,
+  "captureError": null
+}

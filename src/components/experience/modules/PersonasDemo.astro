@@ -251,7 +251,14 @@ const c0 = cases[0]!;
     .pers__visual { aspect-ratio: 16 / 10; min-height: 260px; }
   }
   @media (max-width: 900px) {
-    .pers__visual { aspect-ratio: auto; height: 340px; }
+    /* 7M-I.1 móvil: distribución adaptada — tarjetas apiladas, sin coordenadas absolutas */
+    .pers__visual { aspect-ratio: auto; height: auto; min-height: 0; display: grid; gap: 10px; padding: 12px; }
+    .pers__wires { display: none; }
+    .pers__card, .pers__source, .pers__ai, .pers__human, .pers__work { position: static; translate: none; transform: none; width: auto; min-width: 0; max-width: none; }
+    .pers__ai { width: 64px; aspect-ratio: 1; justify-self: center; }
+    .pers__ai-label { position: static; translate: none; margin-top: 4px; white-space: normal; }
+    .pers__human { width: auto; }
+    .pers__work { justify-self: start; }
     .pers__steps { grid-template-columns: 1fr 1fr; }
     .pers__source { min-width: 130px; }
     .pers__human { min-width: 180px; }

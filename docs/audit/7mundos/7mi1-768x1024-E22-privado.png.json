@@ -19,7 +19,7 @@
     "x": 0,
     "y": -1375.9,
     "w": 768,
-    "h": 2792.5
+    "h": 2832.1
   },
   "navBottom": 61,
   "vh": 1024,
@@ -82,15 +82,15 @@
     "caption": {
       "found": true,
       "rect": {
-        "x": 64,
-        "y": 843.1,
-        "w": 640,
-        "h": 14.4
+        "x": 57,
+        "y": 879.5,
+        "w": 654,
+        "h": 17.6
       },
-      "top": 843.1,
-      "bottom": 857.5,
-      "left": 64,
-      "right": 704,
+      "top": 879.5,
+      "bottom": 897.1,
+      "left": 57,
+      "right": 711,
       "inViewport": true,
       "opacity": "1",
       "display": "block",

@@ -17,9 +17,9 @@
   "opacity": "1",
   "sceneRect": {
     "x": 0,
-    "y": -2162.8,
+    "y": -2137.8,
     "w": 390,
-    "h": 3437.6
+    "h": 3477.2
   },
   "navBottom": 61,
   "vh": 844,
@@ -29,12 +29,12 @@
       "found": true,
       "rect": {
         "x": 20,
-        "y": -2018.8,
+        "y": -1993.8,
         "w": 350,
         "h": 116.6
       },
-      "top": -2018.8,
-      "bottom": -1902.2,
+      "top": -1993.8,
+      "bottom": -1877.2,
       "left": 20,
       "right": 370,
       "inViewport": false,
@@ -47,12 +47,12 @@
       "found": true,
       "rect": {
         "x": 41,
-        "y": 251.7,
+        "y": 276.7,
         "w": 308,
         "h": 227.1
       },
-      "top": 251.7,
-      "bottom": 478.8,
+      "top": 276.7,
+      "bottom": 503.8,
       "left": 41,
       "right": 349,
       "inViewport": true,
@@ -65,12 +65,12 @@
       "found": true,
       "rect": {
         "x": 130,
-        "y": 257,
+        "y": 282,
         "w": 130.4,
         "h": 232.2
       },
-      "top": 257,
-      "bottom": 489.1,
+      "top": 282,
+      "bottom": 514.1,
       "left": 130,
       "right": 260.4,
       "inViewport": true,
@@ -83,12 +83,12 @@
       "found": true,
       "rect": {
         "x": 41,
-        "y": 464.5,
+        "y": 525.8,
         "w": 308,
-        "h": 14.4
+        "h": 17.6
       },
-      "top": 464.5,
-      "bottom": 478.8,
+      "top": 525.8,
+      "bottom": 543.4,
       "left": 41,
       "right": 349,
       "inViewport": true,
@@ -101,12 +101,12 @@
       "found": true,
       "rect": {
         "x": 41,
-        "y": -1053,
+        "y": -1028,
         "w": 308,
         "h": 973.2
       },
-      "top": -1053,
-      "bottom": -79.8,
+      "top": -1028,
+      "bottom": -54.8,
       "left": 41,
       "right": 349,
       "inViewport": false,
@@ -116,15 +116,13 @@
       "text": "Compartido 50 / 100  Capacidad reservada para tu negocio50 Capacidad destinada a"
     }
   },
-  "overlaps": [
-    "rack0×caption (130x14px)"
-  ],
+  "overlaps": [],
   "interact": {
     "stage": {
       "found": true,
       "rect": {
         "x": 41,
-        "y": 251.7,
+        "y": 276.7,
         "w": 308,
         "h": 227.1
       }
@@ -133,7 +131,7 @@
       "found": true,
       "rect": {
         "x": 172,
-        "y": -54.8,
+        "y": -29.8,
         "w": 88.2,
         "h": 40
       }

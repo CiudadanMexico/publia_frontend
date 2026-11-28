@@ -173,12 +173,12 @@
       "found": true,
       "rect": {
         "x": 54,
-        "y": 375.1,
+        "y": 348,
         "w": 133.4,
         "h": 150.1
       },
-      "top": 375.1,
-      "bottom": 525.1,
+      "top": 348,
+      "bottom": 498.1,
       "left": 54,
       "right": 187.4,
       "inViewport": true,
@@ -245,12 +245,12 @@
       "found": true,
       "rect": {
         "x": 54,
-        "y": 528.1,
+        "y": 531.5,
         "w": 169.6,
         "h": 74.1
       },
-      "top": 528.1,
-      "bottom": 602.2,
+      "top": 531.5,
+      "bottom": 605.6,
       "left": 54,
       "right": 223.7,
       "inViewport": true,

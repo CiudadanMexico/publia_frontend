@@ -17,7 +17,7 @@
   "opacity": "1",
   "sceneRect": {
     "x": 0,
-    "y": -521.1,
+    "y": -651.1,
     "w": 390,
     "h": 1536.4
   },
@@ -29,12 +29,12 @@
       "found": true,
       "rect": {
         "x": 20,
-        "y": -375.8,
+        "y": -505.8,
         "w": 350,
         "h": 70.8
       },
-      "top": -375.8,
-      "bottom": -305,
+      "top": -505.8,
+      "bottom": -435,
       "left": 20,
       "right": 370,
       "inViewport": false,
@@ -47,12 +47,12 @@
       "found": true,
       "rect": {
         "x": 20,
-        "y": -409.1,
+        "y": -539.1,
         "w": 350,
         "h": 33.3
       },
-      "top": -409.1,
-      "bottom": -375.8,
+      "top": -539.1,
+      "bottom": -505.8,
       "left": 20,
       "right": 370,
       "inViewport": false,
@@ -65,12 +65,12 @@
       "found": true,
       "rect": {
         "x": 20,
-        "y": -289,
+        "y": -419,
         "w": 350,
         "h": 120
       },
-      "top": -289,
-      "bottom": -169,
+      "top": -419,
+      "bottom": -299,
       "left": 20,
       "right": 370,
       "inViewport": false,
@@ -83,12 +83,12 @@
       "found": true,
       "rect": {
         "x": 20,
-        "y": -91.3,
+        "y": -221.3,
         "w": 350,
         "h": 81.2
       },
-      "top": -91.3,
-      "bottom": -10.1,
+      "top": -221.3,
+      "bottom": -140.1,
       "left": 20,
       "right": 370,
       "inViewport": false,
@@ -101,12 +101,12 @@
       "found": true,
       "rect": {
         "x": 20,
-        "y": 13.9,
+        "y": -116.1,
         "w": 350,
         "h": 233.9
       },
-      "top": 13.9,
-      "bottom": 247.8,
+      "top": -116.1,
+      "bottom": 117.8,
       "left": 20,
       "right": 370,
       "inViewport": false,
@@ -119,12 +119,12 @@
       "found": true,
       "rect": {
         "x": 20,
-        "y": 41.9,
+        "y": -88.1,
         "w": 350,
         "h": 89.1
       },
-      "top": 41.9,
-      "bottom": 131,
+      "top": -88.1,
+      "bottom": 1,
       "left": 20,
       "right": 370,
       "inViewport": false,
@@ -137,15 +137,15 @@
       "found": true,
       "rect": {
         "x": 20,
-        "y": 140.6,
+        "y": 10.6,
         "w": 187.3,
         "h": 40
       },
-      "top": 140.6,
-      "bottom": 180.6,
+      "top": 10.6,
+      "bottom": 50.6,
       "left": 20,
       "right": 207.3,
-      "inViewport": true,
+      "inViewport": false,
       "opacity": "1",
       "display": "flex",
       "visibility": "visible",
@@ -155,12 +155,12 @@
       "found": true,
       "rect": {
         "x": 20,
-        "y": 266.9,
+        "y": 136.9,
         "w": 350,
         "h": 340
       },
-      "top": 266.9,
-      "bottom": 606.9,
+      "top": 136.9,
+      "bottom": 476.9,
       "left": 20,
       "right": 370,
       "inViewport": true,
@@ -173,12 +173,12 @@
       "found": true,
       "rect": {
         "x": 31.4,
-        "y": 356.5,
+        "y": 199.4,
         "w": 130,
         "h": 160.9
       },
-      "top": 356.5,
-      "bottom": 517.4,
+      "top": 199.4,
+      "bottom": 360.3,
       "left": 31.4,
       "right": 161.4,
       "inViewport": true,
@@ -191,12 +191,12 @@
       "found": true,
       "rect": {
         "x": 163,
-        "y": 404.9,
+        "y": 274.9,
         "w": 64,
         "h": 64
       },
-      "top": 404.9,
-      "bottom": 468.9,
+      "top": 274.9,
+      "bottom": 338.9,
       "left": 163,
       "right": 227,
       "inViewport": true,
@@ -209,12 +209,12 @@
       "found": true,
       "rect": {
         "x": 178.6,
-        "y": 359.3,
+        "y": 229.3,
         "w": 180,
         "h": 155.3
       },
-      "top": 359.3,
-      "bottom": 514.6,
+      "top": 229.3,
+      "bottom": 384.6,
       "left": 178.6,
       "right": 358.6,
       "inViewport": true,
@@ -227,12 +227,12 @@
       "found": true,
       "rect": {
         "x": 187.6,
-        "y": 411.6,
+        "y": 281.6,
         "w": 44,
         "h": 50.6
       },
-      "top": 411.6,
-      "bottom": 462.3,
+      "top": 281.6,
+      "bottom": 332.3,
       "left": 187.6,
       "right": 231.6,
       "inViewport": true,
@@ -245,33 +245,33 @@
       "found": true,
       "rect": {
         "x": 31.4,
-        "y": 499,
+        "y": 372.4,
         "w": 160.1,
         "h": 90
       },
-      "top": 499,
-      "bottom": 589,
+      "top": 372.4,
+      "bottom": 462.4,
       "left": 31.4,
       "right": 191.5,
       "inViewport": true,
       "opacity": "1",
       "display": "block",
       "visibility": "visible",
-      "text": "EN PROCESO  El agente está trabajando"
+      "text": "EN PROCESO  Revisión humana en curso"
     },
     "flow": {
       "found": true,
       "rect": {
         "x": 20,
-        "y": 621.3,
+        "y": 491.3,
         "w": 350,
         "h": 281.9
       },
-      "top": 621.3,
-      "bottom": 903.3,
+      "top": 491.3,
+      "bottom": 773.3,
       "left": 20,
       "right": 370,
-      "inViewport": false,
+      "inViewport": true,
       "opacity": "1",
       "display": "grid",
       "visibility": "visible",
@@ -281,12 +281,12 @@
       "found": true,
       "rect": {
         "x": 36,
-        "y": 679.8,
+        "y": 549.8,
         "w": 318,
         "h": 118.5
       },
-      "top": 679.8,
-      "bottom": 798.3,
+      "top": 549.8,
+      "bottom": 668.3,
       "left": 36,
       "right": 354,
       "inViewport": true,
@@ -299,33 +299,32 @@
       "found": true,
       "rect": {
         "x": 36,
-        "y": 807.1,
+        "y": 677.1,
         "w": 318,
         "h": 83.4
       },
-      "top": 807.1,
-      "bottom": 890.5,
+      "top": 677.1,
+      "bottom": 760.5,
       "left": 36,
       "right": 354,
-      "inViewport": false,
+      "inViewport": true,
       "opacity": "1",
       "display": "grid",
       "visibility": "visible",
-      "text": "IA organiza Clasifica el asunto y reúne los datos necesarios."
+      "text": "Revisamos juntos Mar verifica qué cambios son posibles y decide la respuesta."
     }
   },
   "overlaps": [
-    "source×work (130x18px)",
     "ai×human (48x64px)",
     "ai×portrait (39x51px)",
-    "human×work (13x16px)"
+    "human×work (13x12px)"
   ],
   "interact": {
     "caso1": {
       "found": true,
       "rect": {
         "x": 20,
-        "y": 41.9,
+        "y": -88.1,
         "w": 140.7,
         "h": 41
       }
@@ -334,7 +333,7 @@
       "found": true,
       "rect": {
         "x": 167.9,
-        "y": 41.9,
+        "y": -88.1,
         "w": 168.8,
         "h": 41
       }
@@ -343,7 +342,7 @@
       "found": true,
       "rect": {
         "x": 20,
-        "y": 90,
+        "y": -40,
         "w": 133.9,
         "h": 41
       }
@@ -352,7 +351,7 @@
       "found": true,
       "rect": {
         "x": 20,
-        "y": 140.6,
+        "y": 10.6,
         "w": 187.3,
         "h": 40
       }
@@ -361,7 +360,7 @@
       "found": true,
       "rect": {
         "x": 20,
-        "y": 266.9,
+        "y": 136.9,
         "w": 350,
         "h": 340
       }
@@ -370,7 +369,7 @@
       "found": true,
       "rect": {
         "x": 20,
-        "y": 621.3,
+        "y": 491.3,
         "w": 350,
         "h": 281.9
       }
@@ -383,6 +382,6 @@
     "visual",
     "flow"
   ],
-  "keyAllInViewport": false,
+  "keyAllInViewport": true,
   "captureError": null
 }
