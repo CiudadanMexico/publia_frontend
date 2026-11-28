@@ -4,7 +4,7 @@
     768
   ],
   "scene": "E22-compartido",
-  "placed": false,
+  "placed": true,
   "expectedTitle": "¿Cómo quieres repartir tu capacidad?",
   "interaction": {
     "mode": "compartido",
@@ -18,7 +18,7 @@
   "opacity": "1",
   "sceneRect": {
     "x": 0,
-    "y": -119.2,
+    "y": -246.2,
     "w": 1366,
     "h": 2070.8
   },
@@ -30,12 +30,12 @@
       "found": true,
       "rect": {
         "x": 56,
-        "y": 24.8,
+        "y": -102.2,
         "w": 681.1,
         "h": 185.9
       },
-      "top": 24.8,
-      "bottom": 210.7,
+      "top": -102.2,
+      "bottom": 83.7,
       "left": 56,
       "right": 737.1,
       "inViewport": false,
@@ -48,12 +48,12 @@
       "found": true,
       "rect": {
         "x": 56,
-        "y": 447.9,
+        "y": 320.9,
         "w": 1254,
         "h": 1132.6
       },
-      "top": 447.9,
-      "bottom": 1580.5,
+      "top": 320.9,
+      "bottom": 1453.5,
       "left": 56,
       "right": 1310,
       "inViewport": false,
@@ -66,12 +66,12 @@
       "found": true,
       "rect": {
         "x": 56,
-        "y": 447.9,
+        "y": 320.9,
         "w": 712.8,
         "h": 1132.6
       },
-      "top": 447.9,
-      "bottom": 1580.5,
+      "top": 320.9,
+      "bottom": 1453.5,
       "left": 56,
       "right": 768.8,
       "inViewport": false,
@@ -84,15 +84,15 @@
       "found": true,
       "rect": {
         "x": 85,
-        "y": 533,
+        "y": 406,
         "w": 654.8,
         "h": 309.2
       },
-      "top": 533,
-      "bottom": 842.2,
+      "top": 406,
+      "bottom": 715.2,
       "left": 85,
       "right": 739.8,
-      "inViewport": false,
+      "inViewport": true,
       "opacity": "1",
       "display": "table",
       "visibility": "visible",
@@ -102,12 +102,12 @@
       "found": true,
       "rect": {
         "x": 85,
-        "y": 890.2,
+        "y": 763.2,
         "w": 654.8,
         "h": 500.6
       },
-      "top": 890.2,
-      "bottom": 1390.8,
+      "top": 763.2,
+      "bottom": 1263.8,
       "left": 85,
       "right": 739.8,
       "inViewport": false,
@@ -120,12 +120,12 @@
       "found": true,
       "rect": {
         "x": 800.8,
-        "y": 447.9,
+        "y": 320.9,
         "w": 509.2,
         "h": 553.7
       },
-      "top": 447.9,
-      "bottom": 1001.7,
+      "top": 320.9,
+      "bottom": 874.7,
       "left": 800.8,
       "right": 1310,
       "inViewport": false,
@@ -138,15 +138,15 @@
       "found": true,
       "rect": {
         "x": 829.8,
-        "y": 476.9,
+        "y": 349.9,
         "w": 451.2,
         "h": 332.7
       },
-      "top": 476.9,
-      "bottom": 809.7,
+      "top": 349.9,
+      "bottom": 682.7,
       "left": 829.8,
       "right": 1281,
-      "inViewport": false,
+      "inViewport": true,
       "opacity": "1",
       "display": "block",
       "visibility": "visible",
@@ -156,12 +156,12 @@
       "found": true,
       "rect": {
         "x": 900.5,
-        "y": 570.5,
+        "y": 443.5,
         "w": 103.9,
         "h": 192.6
       },
-      "top": 570.5,
-      "bottom": 763.1,
+      "top": 443.5,
+      "bottom": 636.1,
       "left": 900.5,
       "right": 1004.4,
       "inViewport": true,
@@ -174,12 +174,12 @@
       "found": true,
       "rect": {
         "x": 1042,
-        "y": 559.7,
+        "y": 432.7,
         "w": 73.3,
         "h": 135.5
       },
-      "top": 559.7,
-      "bottom": 695.2,
+      "top": 432.7,
+      "bottom": 568.2,
       "left": 1042,
       "right": 1115.3,
       "inViewport": true,
@@ -192,12 +192,12 @@
       "found": true,
       "rect": {
         "x": 1120.5,
-        "y": 619.3,
+        "y": 492.3,
         "w": 57,
         "h": 114.3
       },
-      "top": 619.3,
-      "bottom": 733.6,
+      "top": 492.3,
+      "bottom": 606.6,
       "left": 1120.5,
       "right": 1177.5,
       "inViewport": true,
@@ -210,15 +210,15 @@
       "found": true,
       "rect": {
         "x": 829.8,
-        "y": 795.3,
+        "y": 668.3,
         "w": 451.2,
         "h": 14.4
       },
-      "top": 795.3,
-      "bottom": 809.7,
+      "top": 668.3,
+      "bottom": 682.7,
       "left": 829.8,
       "right": 1281,
-      "inViewport": false,
+      "inViewport": true,
       "opacity": "1",
       "display": "block",
       "visibility": "visible",
@@ -228,12 +228,12 @@
       "found": true,
       "rect": {
         "x": 829.8,
-        "y": 823.7,
+        "y": 696.7,
         "w": 451.2,
         "h": 149
       },
-      "top": 823.7,
-      "bottom": 972.7,
+      "top": 696.7,
+      "bottom": 845.7,
       "left": 829.8,
       "right": 1281,
       "inViewport": false,
@@ -249,7 +249,7 @@
       "found": true,
       "rect": {
         "x": 90,
-        "y": 1415.8,
+        "y": 1288.8,
         "w": 120,
         "h": 40
       }
@@ -258,7 +258,7 @@
       "found": true,
       "rect": {
         "x": 216,
-        "y": 1415.8,
+        "y": 1288.8,
         "w": 88.2,
         "h": 40
       }
@@ -267,7 +267,7 @@
       "found": true,
       "rect": {
         "x": 829.8,
-        "y": 476.9,
+        "y": 349.9,
         "w": 451.2,
         "h": 332.7
       }
@@ -276,7 +276,7 @@
       "found": true,
       "rect": {
         "x": 85,
-        "y": 533,
+        "y": 406,
         "w": 654.8,
         "h": 309.2
       }
@@ -285,7 +285,7 @@
       "found": true,
       "rect": {
         "x": 222.8,
-        "y": 1470.8,
+        "y": 1343.8,
         "w": 220.2,
         "h": 44.4
       }
@@ -301,6 +301,6 @@
     "rack2",
     "caption"
   ],
-  "keyAllInViewport": false,
+  "keyAllInViewport": true,
   "captureError": null
 }

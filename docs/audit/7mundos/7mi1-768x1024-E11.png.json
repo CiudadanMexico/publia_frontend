@@ -246,18 +246,18 @@
       "rect": {
         "x": 54,
         "y": 528.1,
-        "w": 176.5,
+        "w": 169.6,
         "h": 74.1
       },
       "top": 528.1,
       "bottom": 602.2,
       "left": 54,
-      "right": 230.5,
+      "right": 223.7,
       "inViewport": true,
       "opacity": "1",
       "display": "block",
       "visibility": "visible",
-      "text": "EN PROCESO  Siguiente acción preparada"
+      "text": "EN PROCESO  Revisión humana en curso"
     },
     "flow": {
       "found": true,
@@ -311,7 +311,7 @@
       "opacity": "1",
       "display": "grid",
       "visibility": "visible",
-      "text": "Seguimiento listo Queda una respuesta preparada para que la persona la confirme."
+      "text": "Revisamos juntos Mar verifica qué cambios son posibles y decide la respuesta."
     }
   },
   "overlaps": [],

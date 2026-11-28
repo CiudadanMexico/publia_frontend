@@ -257,7 +257,7 @@
       "opacity": "1",
       "display": "block",
       "visibility": "visible",
-      "text": "EN PROCESO  El agente está trabajando"
+      "text": "EN PROCESO  Revisión humana en curso"
     },
     "flow": {
       "found": true,
@@ -311,7 +311,7 @@
       "opacity": "1",
       "display": "grid",
       "visibility": "visible",
-      "text": "IA organiza Clasifica el asunto y reúne los datos necesarios."
+      "text": "Revisamos juntos Mar verifica qué cambios son posibles y decide la respuesta."
     }
   },
   "overlaps": [
