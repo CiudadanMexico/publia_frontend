@@ -8,6 +8,7 @@
  * prefers-reduced-motion: arranque detenido (estático en etapa 1).
  */
 import { PERSONAS_CASES, type PersonasCase } from '../../data/personas';
+import { splitIcon, iconKey } from './persIcons';
 import { track } from './events';
 
 export function bindPersonas(): void {
@@ -27,7 +28,12 @@ export function bindPersonas(): void {
   const elIndicator = wrap.querySelector('[data-pers-indicator]');
   const elWork = wrap.querySelector('[data-pers-work-status]');
   const elKind = wrap.querySelector('[data-pers-kind]');
+  const elKindLabel = wrap.querySelector('[data-pers-kind-label]');
+  const elKindUse = wrap.querySelector('[data-pers-kind-use]');
   const elOutTitle = wrap.querySelector('[data-pers-out-title]');
+  const elOutLabel = wrap.querySelector('[data-pers-out-label]');
+  const elOutUse = wrap.querySelector('[data-pers-out-use]');
+  const elMotionUse = wrap.querySelector('[data-pers-motion-use]');
   const elOutText = wrap.querySelector('[data-pers-out-text]');
   const stepEls = [...wrap.querySelectorAll<HTMLElement>('[data-pers-stage]')];
   const aiEl = wrap.querySelector<HTMLElement>('[data-pers-ai]');
@@ -54,7 +60,9 @@ export function bindPersonas(): void {
       el.classList.toggle('is-done', j < stage);
     });
     const step = c.steps[stage];
-    if (elOutTitle && step) elOutTitle.textContent = step[0];
+    if (elOutLabel && step) elOutLabel.textContent = splitIcon(step[0])[1];
+    if (elOutUse && step) elOutUse.setAttribute('href', `#pers-ic-${iconKey(splitIcon(step[0])[0])}`);
+    if (elOutTitle && step) elOutTitle.setAttribute('data-icon', splitIcon(step[0])[0]);
     if (elOutText && step) elOutText.textContent = step[1];
     if (elWork) elWork.textContent = c.workStatus[stage] ?? '';
     if (elIndicator) elIndicator.innerHTML = `<i></i> ${c.humanIndicator[stage] ?? 'DISPONIBLE'}`;
@@ -70,11 +78,12 @@ export function bindPersonas(): void {
     if (elAgentRole) elAgentRole.textContent = c.agent;
     if (elHumanName) elHumanName.textContent = c.human;
     if (elHumanRole) elHumanRole.textContent = c.role;
-    if (elKind) elKind.textContent = c.kind;
+    if (elKindLabel) elKindLabel.textContent = splitIcon(c.kind)[1];
+    if (elKindUse) elKindUse.setAttribute('href', `#pers-ic-${iconKey(splitIcon(c.kind)[0])}`);
     // los pasos del nuevo caso se repintan con el nuevo markup
     const stepsBox = wrap.querySelector('[data-pers-steps]');
     if (stepsBox) {
-      stepsBox.innerHTML = c.steps.map((s, i) => `<li class="pers__step" data-pers-stage="${i}" data-index="${i}"><b>${String(i + 1).padStart(2, '0')}</b><span>${s[0].replace(/^[^\s]+\s/, '')}</span></li>`).join('');
+      stepsBox.innerHTML = c.steps.map((s, i) => `<li class="pers__step" data-pers-stage="${i}" data-index="${i}"><b>${String(i + 1).padStart(2, '0')}</b><span>${splitIcon(s[0])[1]}</span></li>`).join('');
     }
     // re-coleccionar referencias a los pasos (acabamos de reescribirlos)
     stepEls.length = 0;
@@ -140,7 +149,8 @@ export function bindPersonas(): void {
   motionBtn?.addEventListener('click', () => {
     userStopped = !userStopped;
     motionBtn.setAttribute('aria-pressed', String(userStopped));
-    if (motionText) motionText.textContent = userStopped ? '▶ Reanudar animación' : '⏸ Detener animación';
+    if (motionText) motionText.textContent = userStopped ? 'Reanudar animación' : 'Detener animación';
+    if (elMotionUse) elMotionUse.setAttribute('href', userStopped ? '#pers-ic-play' : '#pers-ic-pause');
     if (userStopped) halt();
     else start();
   });

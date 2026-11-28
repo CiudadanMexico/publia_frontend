@@ -66,6 +66,8 @@ const mailto = buildMailto({ route: 'unclassified', traits: [] });
   .conversion__mail:focus-visible, .conversion__toform:focus-visible { outline: 3px solid var(--scene-accent, #ffca34); outline-offset: 3px; }
   .conversion__toform { font-size: 0.9rem; opacity: 0.85; }
   .conversion__more { margin-top: 3rem; }
+  /* 7M-I.1: en escritorio el formulario vive a la derecha; el ancla sólo aporta en móvil */
+  @media (min-width: 1024px) { .conversion__toform { display: none; } }
   .conversion__more-title { font-size: 1.05rem; letter-spacing: .06em; text-transform: uppercase; color: var(--scene-ink, #eef0f6); opacity: .85; margin: 0 0 .8rem; }
   .hero__cards { list-style: none; display: flex; flex-wrap: wrap; gap: .4rem; padding: 0; margin: 0; max-width: 34rem; }
   .hero__cards li { position: relative; }

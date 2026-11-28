@@ -400,6 +400,31 @@ html[data-act='hero'] .prism-layer {
     grid-column: 1 / -1;
   }
 }
+
+/* 7M-I.1: E11 y E22 no tienen ilustración externa que justifique reservar columnas:
+   sus módulos usan las 12 columnas disponibles en escritorio. E30 usa un reparto
+   propio (cta izquierda 5 / formulario derecha 7 / knowledge ancho completo). */
+@media (min-width: 1024px) {
+  #escena-e11.scene[data-layout='split'] .scene__surface > section,
+  #escena-e11.scene[data-layout='split'] .scene__surface > div[data-module],
+  #escena-e22.scene[data-layout='split'] .scene__surface > section,
+  #escena-e22.scene[data-layout='split'] .scene__surface > div[data-module] {
+    grid-column: 1 / -1;
+  }
+  #escena-e30.scene[data-layout='split'] .scene__surface > [data-module='cta'] {
+    grid-column: 1 / span 5;
+    grid-row: 1;
+    align-self: start;
+  }
+  #escena-e30.scene[data-layout='split'] .scene__surface > [data-module='form'] {
+    grid-column: 6 / -1;
+    grid-row: 1;
+    align-self: start;
+  }
+  #escena-e30.scene[data-layout='split'] .scene__surface > [data-module='knowledge'] {
+    grid-column: 1 / -1;
+  }
+}
 .scene[data-layout='center'] .scene__inner,
 .scene[data-layout='pipeline'] .scene__inner,
 .scene[data-layout='map'] .scene__inner,

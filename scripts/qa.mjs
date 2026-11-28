@@ -959,6 +959,23 @@ const e30dup = await page.evaluate(() => ({
 }));
 check('7M-I E30: UN formulario con UN submit de WhatsApp (el CTA del módulo conocimiento es contacto aparte), UN encabezado visible «Vamos a conocernos», correo alternativo y ancla al formulario', e30dup.forms === 1 && e30dup.submits === 1 && e30dup.waLinks >= 1 && e30dup.h2 === 1 && e30dup.h3waf === 0 && e30dup.mail && e30dup.toform, JSON.stringify(e30dup));
 
+// 7M-I.1 E30: layout 2 columnas en escritorio (cta 5 / form 7) y unicidad real en TODO el Home
+const e30lay = await page.evaluate(() => {
+  const sec = document.querySelector('#escena-e30');
+  const cta = sec.querySelector('[data-module="cta"]');
+  const form = sec.querySelector('[data-module="form"]');
+  const cr = cta.getBoundingClientRect(); const fr = form.getBoundingClientRect();
+  return {
+    ctaCol: getComputedStyle(cta).gridColumn, formCol: getComputedStyle(form).gridColumn,
+    sideBySide: fr.left >= cr.right - 2 && Math.abs(cr.top - fr.top) < 240,
+    formsHome: document.querySelectorAll('form').length,
+    waFormsHome: document.querySelectorAll('[data-wa-form]').length,
+    waSubmitsHome: document.querySelectorAll('[data-wa-submit]').length,
+    dupIds: (() => { const seen = {}; const d = []; document.querySelectorAll('#escena-e29, #escena-e30, footer [id]').forEach((e) => { if (e.id) { seen[e.id] = (seen[e.id] ?? 0) + 1; } }); Object.entries(seen).filter(([, n]) => n > 1).forEach(([k, n]) => d.push(k + '×' + n)); return d; })(),
+  };
+});
+check('7M-I.1 E30 1440: cta(1/span 5) y formulario(6/-1) lado a lado; UN solo form, UN wa-form y UN submit en todo el Home; sin IDs duplicados en cierre/footer', e30lay.ctaCol === '1 / span 5' && e30lay.formCol === '6 / -1' && e30lay.sideBySide && e30lay.formsHome === 1 && e30lay.waFormsHome === 1 && e30lay.waSubmitsHome === 1 && e30lay.dupIds.length === 0, JSON.stringify(e30lay));
+
 const waInvalid = await page.evaluate(() => {
   const form = document.querySelector('#escena-e30 [data-wa-form-el]');
   if (!form) return { errorShown: false, href: '' };
@@ -1525,6 +1542,29 @@ const h22c = await page.evaluate(() => ({
   chipsWait: document.querySelectorAll('#escena-e22 .housing7__chip--wait').length,
 }));
 check('7M-I E22: volver a compartido restaura 10 slots + 20 reservados y chips 3 en proceso / 4 en espera', h22c.lit0 === 10 && h22c.reserved === 20 && h22c.chipsOn === 3 && h22c.chipsWait === 4, JSON.stringify(h22c));
+
+// 7M-I.1 E22: módulo a 12 columnas; racks dentro del stage y sin solaparse (bounding boxes)
+const rackGeo = () => {
+  const sec = document.querySelector('#escena-e22');
+  const stage = sec.querySelector('.housing7__stage');
+  const sr = stage.getBoundingClientRect();
+  const racks = [...sec.querySelectorAll('.housing7__rack')].map((el) => ({ r: el.getBoundingClientRect(), op: parseFloat(getComputedStyle(el).opacity) }));
+  const vis = racks.filter((x) => x.op > 0.5).map((x) => x.r);
+  const ov = (a, b) => !(a.right <= b.left || b.right <= a.left || a.bottom <= b.top || b.bottom <= a.top);
+  const pairs = [];
+  for (let i = 0; i < vis.length; i++) for (let j = i + 1; j < vis.length; j++) if (ov(vis[i], vis[j])) pairs.push(i + '-' + j);
+  const outside = vis.filter((r) => r.left < sr.left - 1 || r.right > sr.right + 1 || r.top < sr.top - 1 || r.bottom > sr.bottom + 1).length;
+  const titles = [...sec.querySelectorAll('.housing7__rack-title')].every((t) => { const b = t.getBoundingClientRect(); return b.left >= sr.left - 1 && b.right <= sr.right + 1 && b.bottom <= sr.bottom + 1; });
+  return { col: getComputedStyle(sec.querySelector('[data-housing]')).gridColumn, overlap: pairs, outside, titles, stageW: Math.round(sr.width), stageH: Math.round(sr.height), mode: stage.dataset.mode };
+};
+const e22lay = await page.evaluate(rackGeo);
+check('7M-I.1 E22 1440 compartido: módulo a 12 columnas; 3 racks dentro del stage, etiquetas dentro y CERO solapamientos', e22lay.col === '1 / -1' && e22lay.overlap.length === 0 && e22lay.outside === 0 && e22lay.titles, JSON.stringify(e22lay));
+await clickJs('#escena-e22 [data-housing-mode="privado"]');
+await page.waitForTimeout(1300);
+const e22layP = await page.evaluate(rackGeo);
+check('7M-I.1 E22 1440 privado (transición incluida): racks visibles sin solaparse ni salir del stage', e22layP.mode === 'privado' && e22layP.overlap.length === 0 && e22layP.outside === 0 && e22layP.titles, JSON.stringify(e22layP));
+await clickJs('#escena-e22 [data-housing-mode="compartido"]');
+await page.waitForTimeout(800);
 // edición de cantidad recalcula sin cambiar modalidad
 const h22d = await page.evaluate(() => {
   const i = document.querySelector('#escena-e22 [data-housing-qty="auto"]');
@@ -1597,20 +1637,77 @@ for (let i = 0; i < 6; i++) {
 const advances = e11t.filter((v, i) => i > 0 && v !== e11t[i - 1]).length;
 check('7M-I E11: tras salir y volver, un solo avance por intervalo (sin temporizadores acumulados)', advances >= 3 && advances <= 6, `seq=${e11t.join('')} advances=${advances}`);
 // 7M-I §10: en escritorio, selectores + diagrama horizontal + panel de 4 etapas caben a la vez
+// 7M-I.1: buscar una posición natural de scroll donde título, selectores, diagrama y panel
+// azul estén SIMULTÁNTANEAMENTE dentro del viewport y bajo la navbar (top >= navBottom)
 await wheelToSceneD('#escena-e11 .pers__visual');
-for (let i = 0; i < 24; i++) {
-  const top = await dEval(() => Math.round(document.querySelector('#escena-e11 .pers__controls')?.getBoundingClientRect().top ?? -999));
-  if (top >= 0 && top <= 30) break;
-  await demoPage.evaluate((d) => { window.__publiaLastProgrammaticScroll = Date.now(); window.dispatchEvent(new WheelEvent('wheel', { deltaY: d, bubbles: true })); window.scrollBy({ top: d * 0.55, behavior: 'instant' }); }, top > 30 ? 160 : -160);
-  await demoPage.waitForTimeout(240);
+const navBottom = await dEval(() => Math.round((document.querySelector('.nav, header, [data-nav]')?.getBoundingClientRect().bottom ?? 72)));
+let fit = null;
+for (let i = 0; i < 30 && !fit; i++) {
+  const cand = await dEval((nb) => {
+    const q = (s) => document.querySelector(s)?.getBoundingClientRect();
+    const t = q('#escena-e11 .pers__intro .catalog__title');
+    const c = q('#escena-e11 .pers__controls');
+    const v = q('#escena-e11 .pers__visual');
+    const f = q('#escena-e11 .pers__flow');
+    const h = q('#escena-e11 .pers__human');
+    const a = q('#escena-e11 .pers__ai');
+    if (!t || !c || !v || !f) return null;
+    const vh = window.innerHeight;
+    const all = [t, c, v, f, h, a];
+    const top = Math.min(...all.map((r) => r.top));
+    const bottom = Math.max(...all.map((r) => r.bottom));
+    const inVp = top >= nb && bottom <= vh && all.every((r) => r.left >= 0 && r.right <= window.innerWidth);
+    return { ok: inVp, vh, navBottom: nb, ratio: v.width > 0 ? +(v.width / v.height).toFixed(2) : NaN, top: +top.toFixed(0), bottom: +bottom.toFixed(0), w: Math.round(v.width), h: Math.round(v.height) };
+  }, navBottom);
+  if (cand?.ok) fit = cand;
+  await demoPage.evaluate((d) => { window.__publiaLastProgrammaticScroll = Date.now(); window.dispatchEvent(new WheelEvent('wheel', { deltaY: d, bubbles: true })); window.scrollBy({ top: d * 0.5, behavior: 'instant' }); }, cand && cand.bottom > cand.vh ? 140 : -140);
+  await demoPage.waitForTimeout(200);
 }
-const fit = await dEval(() => {
-  const c = document.querySelector('#escena-e11 .pers__controls')?.getBoundingClientRect();
-  const v = document.querySelector('#escena-e11 .pers__visual')?.getBoundingClientRect();
-  const f = document.querySelector('#escena-e11 .pers__flow')?.getBoundingClientRect();
-  return { vh: window.innerHeight, ratio: v && v.width > 0 ? +(v.width / v.height).toFixed(2) : NaN, cB: c ? +c.bottom.toFixed(1) : 0, vB: v ? +v.bottom.toFixed(1) : 0, fB: f ? +f.bottom.toFixed(1) : 0 };
+check('7M-I.1 E11 escritorio 1440x900: título, selectores, persona, agente, diagrama (2.5–3:1) y panel azul visibles a la vez bajo la navbar en posición natural', !!fit && fit.ratio >= 2.4 && fit.ratio <= 3.2, JSON.stringify(fit));
+// 7M-I.1: E11 usa las 12 columnas; sin »}" suelto ni emojis (cuadrados) en sus textos
+const lay11 = await dEval(() => {
+  const mod = document.querySelector('#escena-e11 [data-module]');
+  const intro = document.querySelector('#escena-e11 .pers__intro');
+  const stray = [...(intro?.querySelectorAll('*') ?? [])].some((e) => [...e.childNodes].some((n) => n.nodeType === 3 && n.textContent.includes('}')));
+  const emoji = /\p{Extended_Pictographic}/u;
+  const sec = document.querySelector('#escena-e11');
+  const emojiHit = [...sec.querySelectorAll('.pers__intro, .pers__controls, .pers__flow, .pers__stage')].some((e) => emoji.test(e.textContent ?? ''));
+  const persCols = getComputedStyle(sec.querySelector('.pers')).gridTemplateColumns.split(' ').length;
+  return { col: getComputedStyle(mod).gridColumn, stray, emojiHit, persCols };
 });
-check('7M-I §10 E11 escritorio: selectores, diagrama horizontal (2.5–3:1) y panel de 4 etapas visibles a la vez en el viewport', fit.ratio >= 2.4 && fit.ratio <= 3.2 && fit.cB <= fit.vh && fit.vB <= fit.vh && fit.fB <= fit.vh, JSON.stringify(fit));
+check('7M-I.1 E11: módulo a 12 columnas (grid 2 col internas en escritorio), sin »}" suelto y sin emojis en textos', lay11.col === '1 / -1' && lay11.persCols === 2 && !lay11.stray && !lay11.emojiHit, JSON.stringify(lay11));
+// 7M-I.1: misma exigencia a 1366x768
+await demoPage.setViewportSize({ width: 1366, height: 768 });
+await demoPage.reload({ waitUntil: 'load', timeout: 90000 }).catch(() => {});
+await demoPage.waitForFunction(() => document.querySelector('[data-prism-canvas]')?.dataset.world === 'hero', null, { timeout: 60000 }).catch(() => {});
+await demoPage.waitForTimeout(2200);
+await demoPage.evaluate(() => { window.__publiaLastProgrammaticScroll = Date.now(); document.querySelector('[data-route-choice="efficiency"]')?.click(); });
+await demoPage.waitForFunction(() => document.documentElement.dataset.act === 'efficiency', null, { timeout: 30000 }).catch(() => {});
+await demoPage.waitForTimeout(3400);
+await wheelToSceneD('#escena-e11 .pers__visual');
+let fit1366 = null;
+const navBottom2 = await dEval(() => Math.round((document.querySelector('.nav, header, [data-nav]')?.getBoundingClientRect().bottom ?? 72)));
+for (let i = 0; i < 30 && !fit1366; i++) {
+  const cand = await dEval((nb) => {
+    const q = (s) => document.querySelector(s)?.getBoundingClientRect();
+    const all = ['#escena-e11 .pers__intro .catalog__title', '#escena-e11 .pers__controls', '#escena-e11 .pers__visual', '#escena-e11 .pers__flow', '#escena-e11 .pers__human', '#escena-e11 .pers__ai'].map(q).filter(Boolean);
+    const vh = window.innerHeight;
+    const top = Math.min(...all.map((r) => r.top)); const bottom = Math.max(...all.map((r) => r.bottom));
+    const v = q('#escena-e11 .pers__visual');
+    return { ok: top >= nb && bottom <= vh && all.every((r) => r.left >= 0 && r.right <= innerWidth), ratio: v.width / v.height, top, bottom, vh };
+  }, navBottom2);
+  if (cand?.ok) fit1366 = cand;
+  await demoPage.evaluate((d) => { window.__publiaLastProgrammaticScroll = Date.now(); window.dispatchEvent(new WheelEvent('wheel', { deltaY: d, bubbles: true })); window.scrollBy({ top: d * 0.5, behavior: 'instant' }); }, cand && cand.bottom > cand.vh ? 140 : -140);
+  await demoPage.waitForTimeout(200);
+}
+check('7M-I.1 E11 escritorio 1366x768: título, selectores, diagrama y panel visibles a la vez bajo la navbar', !!fit1366 && fit1366.ratio >= 2.4 && fit1366.ratio <= 3.2, JSON.stringify(fit1366));
+await demoPage.setViewportSize({ width: 1440, height: 900 });
+await demoPage.reload({ waitUntil: 'load', timeout: 90000 }).catch(() => {});
+await demoPage.waitForFunction(() => document.querySelector('[data-prism-canvas]')?.dataset.world === 'hero', null, { timeout: 60000 }).catch(() => {});
+await demoPage.waitForTimeout(2200);
+await demoPage.evaluate(() => { window.__publiaLastProgrammaticScroll = Date.now(); document.querySelector('[data-route-choice="efficiency"]')?.click(); });
+await demoPage.waitForFunction(() => document.documentElement.dataset.act === 'efficiency', null, { timeout: 30000 }).catch(() => {});
+await demoPage.waitForTimeout(3400);
 
 // Bloque D: membresías (E27)
 await page.evaluate(() => document.querySelector('#escena-e27')?.scrollIntoView({ behavior: 'instant' }));

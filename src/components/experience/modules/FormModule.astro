@@ -60,5 +60,7 @@ const waBase = `https://wa.me/${COPY_7MF.contact.number}?text=`;
   .waf__submit { min-height: 48px; padding: 14px 22px; font-size: 16px; border-radius: 999px; text-decoration: none; display: inline-flex; align-items: center; }
   .waf__submit:focus-visible { outline: 3px solid var(--scene-accent, #ffca34); outline-offset: 3px; }
   .waf__privacy { margin: 0; font-size: .8rem; opacity: .7; max-width: 52ch; }
+  /* 7M-I.1: E30 en escritorio reparte cta(5)/form(7); el form llena su columna */
+  #escena-e30 .waf { max-width: none; margin-top: 0; }
   @media (max-width: 639px) { .waf { padding: var(--panel-pad, 20px); } }
 </style>
