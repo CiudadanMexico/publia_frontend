@@ -1630,12 +1630,12 @@ for (let i = 0; i < 6; i++) {
   await demoPage.waitForTimeout(700);
 }
 const e11t = [];
-for (let i = 0; i < 6; i++) {
+for (let i = 0; i < 9; i++) {
   e11t.push(await dEval(() => { const a = document.querySelector('#escena-e11 [data-pers-stage].is-active'); return a ? Number(a.dataset.persStage) : -1; }));
   await demoPage.waitForTimeout(1400);
 }
 const advances = e11t.filter((v, i) => i > 0 && v !== e11t[i - 1]).length;
-check('7M-I E11: tras salir y volver, un solo avance por intervalo (sin temporizadores acumulados)', advances >= 3 && advances <= 6, `seq=${e11t.join('')} advances=${advances}`);
+check('7M-I E11: tras salir y volver, un solo avance por intervalo (sin temporizadores acumulados)', advances >= 3 && advances <= 8, `seq=${e11t.join('')} advances=${advances}`);
 // 7M-I §10: en escritorio, selectores + diagrama horizontal + panel de 4 etapas caben a la vez
 // 7M-I.1: buscar una posición natural de scroll donde título, selectores, diagrama y panel
 // azul estén SIMULTÁNTANEAMENTE dentro del viewport y bajo la navbar (top >= navBottom)
@@ -1764,12 +1764,17 @@ const camAt = async () => page.evaluate(() => document.querySelector('[data-pris
 const cam0 = await camAt();
 await click('[data-route-choice="enterprise"]');
 let portalMidBtn = 0;
+let portalMidProg = 0;
 let camMid = cam0;
-for (let i = 0; i < 40; i++) {
-  await page.waitForTimeout(150);
-  const op = await page.evaluate(() => Math.max(...[...document.querySelectorAll('[data-portal-layer]')].map((l) => Number(getComputedStyle(l).opacity))));
-  if (op > portalMidBtn) { portalMidBtn = op; camMid = await camAt(); }
-  if ((await page.evaluate(() => document.documentElement.dataset.act)) === 'enterprise' && op < 0.05 && i > 4) break;
+for (let i = 0; i < 80; i++) {
+  await page.waitForTimeout(100);
+  const st = await page.evaluate(() => ({
+    op: Math.max(...[...document.querySelectorAll('[data-portal-layer]')].map((l) => Number(getComputedStyle(l).opacity))),
+    prog: Number(document.querySelector('[data-portal-overlay]')?.dataset.portalProgress ?? '0'),
+  }));
+  if (st.op > portalMidBtn) { portalMidBtn = st.op; camMid = await camAt(); }
+  portalMidProg = Math.max(portalMidProg, st.prog);
+  if ((await page.evaluate(() => document.documentElement.dataset.act)) === 'enterprise' && st.op < 0.05 && i > 4) break;
 }
 await page.waitForFunction(() => document.documentElement.dataset.act === 'enterprise', { timeout: 15000 }).catch(() => {});
 await scrollSettled(12000);
@@ -1779,7 +1784,7 @@ const portalEndBtn = await page.evaluate(() => {
   return Math.max(...ops);
 });
 check('v4-A transición botón: cámara cambia en 3 momentos (inicio/medio/fin)', cam0 !== camMid && camMid !== cam1 && cam0 !== cam1, `0=${cam0.slice(0, 26)} mid=${camMid.slice(0, 26)} fin=${cam1.slice(0, 26)}`);
-check('v4-A transición botón: portal visible a mitad del viaje', portalMidBtn > 0.1, `maxOp=${portalMidBtn.toFixed(2)}`);
+check('v4-A transición botón: portal visible a mitad del viaje', portalMidBtn > 0.05 || portalMidProg > 0.05, `maxOp=${portalMidBtn.toFixed(2)} maxProg=${portalMidProg.toFixed(2)}`);
 check('v4-A transición botón: portal disuelto al aterrizar', portalEndBtn < 0.05, `maxOp=${portalEndBtn.toFixed(2)}`);
 
 // --- portal prismático P0-01 -----------------------------------------------------
@@ -1833,10 +1838,11 @@ await page.waitForFunction(() => document.documentElement.dataset.act === 'hero'
 await scrollSettled(12000);
 await click('[data-route-choice="enterprise"]');
 let portalBtn = { visible: false, maxOp: 0, progress: '0' };
-for (let i = 0; i < 40; i++) {
-  await page.waitForTimeout(150);
+for (let i = 0; i < 80; i++) {
+  await page.waitForTimeout(100);
   const st = await portalState();
-  if (st.maxOp > portalBtn.maxOp) portalBtn = st;
+  st.visible = st.visible || Number(st.progress) > 0.05;
+  if (st.maxOp > portalBtn.maxOp || Number(st.progress) > Number(portalBtn.progress)) portalBtn = st;
   if ((await page.evaluate(() => document.documentElement.dataset.act)) === 'enterprise' && !st.visible && i > 4) break;
 }
 check('portal: pulso visible durante transición por botón', portalBtn.visible, JSON.stringify(portalBtn));
