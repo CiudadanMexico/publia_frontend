@@ -15,7 +15,7 @@ export const PERS_ICON_KEYS: Record<string, string> = {
 
 /** Devuelve [emoji, resto] separando el pictograma inicial. */
 export function splitIcon(text: string): [string, string] {
-  const m = text.match(/^(\p{Extended_Pictographic}(?:\u200d\p{Extended_Pictographic})*)\s*(.*)$/u);
+  const m = text.match(/^(\p{Extended_Pictographic}(?:[\u200d\uFE0F]\p{Extended_Pictographic})*\uFE0F?)\s*(.*)$/u);
   if (!m) return ['', text];
   return [m[1] ?? '', m[2] ?? ''];
 }
