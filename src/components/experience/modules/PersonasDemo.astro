@@ -204,7 +204,7 @@ const c0 = cases[0]!;
   .pers__packet { opacity: .32; transition: opacity .3s; }
   .pers__visual.is-running .pers__packet { opacity: .95; }
   .pers__card { position: absolute; background: rgba(255,255,255,.87); border: 1px solid #efddd4; border-radius: 0.9rem; padding: 0.55rem 0.75rem; }
-  .pers__source { left: 3%; top: 42%; translate: 0 -50%; width: 19%; min-width: 150px; }
+  .pers__source { left: 3%; top: 36%; translate: 0 -50%; width: 19%; min-width: 150px; }
   .pers__source.pulse { animation: persPulse .8s ease-out; }
   @keyframes persPulse { 0% { box-shadow: 0 0 0 4px rgba(255, 206, 40, .55); } 100% { box-shadow: 0 0 0 0 transparent; } }
   .pers__tag { display: block; font-size: 0.6rem; letter-spacing: .14em; color: #b0622f; font-weight: 800; }
@@ -252,7 +252,7 @@ const c0 = cases[0]!;
   }
   @media (max-width: 900px) {
     /* 7M-I.1 móvil: distribución adaptada — tarjetas apiladas, sin coordenadas absolutas */
-    .pers__visual { aspect-ratio: auto; height: auto; min-height: 0; display: grid; gap: 10px; padding: 12px; }
+    .pers__visual { aspect-ratio: auto; height: auto; min-height: 0; display: grid; gap: 10px; padding: 12px; overflow: visible; }
     .pers__wires { display: none; }
     .pers__card, .pers__source, .pers__ai, .pers__human, .pers__work { position: static; translate: none; transform: none; width: auto; min-width: 0; max-width: none; }
     .pers__ai { width: 64px; aspect-ratio: 1; justify-self: center; }

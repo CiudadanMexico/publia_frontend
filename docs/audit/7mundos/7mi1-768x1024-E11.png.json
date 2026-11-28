@@ -19,7 +19,7 @@
     "x": 0,
     "y": -323,
     "w": 768,
-    "h": 1273.1
+    "h": 1373.1
   },
   "navBottom": 61,
   "vh": 1024,
@@ -157,30 +157,30 @@
         "x": 32,
         "y": 280.1,
         "w": 704,
-        "h": 340
+        "h": 440
       },
       "top": 280.1,
-      "bottom": 620.1,
+      "bottom": 720.1,
       "left": 32,
       "right": 736,
       "inViewport": true,
       "opacity": "1",
-      "display": "block",
+      "display": "grid",
       "visibility": "visible",
       "text": "01 / NECESIDAD Una consulta llegó «¿Puedo cambiar la dirección de entrega?»    A"
     },
     "source": {
       "found": true,
       "rect": {
-        "x": 54,
-        "y": 348,
-        "w": 133.4,
-        "h": 150.1
+        "x": 45,
+        "y": 293.1,
+        "w": 678,
+        "h": 79.5
       },
-      "top": 348,
-      "bottom": 498.1,
-      "left": 54,
-      "right": 187.4,
+      "top": 293.1,
+      "bottom": 372.5,
+      "left": 45,
+      "right": 723,
       "inViewport": true,
       "opacity": "1",
       "display": "block",
@@ -191,12 +191,12 @@
       "found": true,
       "rect": {
         "x": 352,
-        "y": 418.1,
+        "y": 382.5,
         "w": 64,
-        "h": 64
+        "h": 164
       },
-      "top": 418.1,
-      "bottom": 482.1,
+      "top": 382.5,
+      "bottom": 546.6,
       "left": 352,
       "right": 416,
       "inViewport": true,
@@ -208,15 +208,15 @@
     "human": {
       "found": true,
       "rect": {
-        "x": 531.4,
-        "y": 370.3,
-        "w": 182.5,
-        "h": 159.7
+        "x": 45,
+        "y": 556.6,
+        "w": 678,
+        "h": 75.8
       },
-      "top": 370.3,
-      "bottom": 529.9,
-      "left": 531.4,
-      "right": 714,
+      "top": 556.6,
+      "bottom": 632.4,
+      "left": 45,
+      "right": 723,
       "inViewport": true,
       "opacity": "1",
       "display": "flex",
@@ -226,15 +226,15 @@
     "portrait": {
       "found": true,
       "rect": {
-        "x": 540.4,
-        "y": 424.8,
+        "x": 54,
+        "y": 569.2,
         "w": 44,
         "h": 50.6
       },
-      "top": 424.8,
-      "bottom": 475.4,
-      "left": 540.4,
-      "right": 584.4,
+      "top": 569.2,
+      "bottom": 619.8,
+      "left": 54,
+      "right": 98,
       "inViewport": true,
       "opacity": "1",
       "display": "block",
@@ -244,31 +244,31 @@
     "work": {
       "found": true,
       "rect": {
-        "x": 54,
-        "y": 531.5,
-        "w": 169.6,
+        "x": 45,
+        "y": 642.4,
+        "w": 176.5,
         "h": 74.1
       },
-      "top": 531.5,
-      "bottom": 605.6,
-      "left": 54,
-      "right": 223.7,
+      "top": 642.4,
+      "bottom": 716.5,
+      "left": 45,
+      "right": 221.5,
       "inViewport": true,
       "opacity": "1",
       "display": "block",
       "visibility": "visible",
-      "text": "EN PROCESO  Revisión humana en curso"
+      "text": "EN PROCESO  Siguiente acción preparada"
     },
     "flow": {
       "found": true,
       "rect": {
         "x": 32,
-        "y": 634.5,
+        "y": 734.5,
         "w": 704,
         "h": 203.6
       },
-      "top": 634.5,
-      "bottom": 838.1,
+      "top": 734.5,
+      "bottom": 938.1,
       "left": 32,
       "right": 736,
       "inViewport": true,
@@ -281,12 +281,12 @@
       "found": true,
       "rect": {
         "x": 48,
-        "y": 674.5,
+        "y": 774.5,
         "w": 672,
         "h": 79.6
       },
-      "top": 674.5,
-      "bottom": 754.1,
+      "top": 774.5,
+      "bottom": 854.1,
       "left": 48,
       "right": 720,
       "inViewport": true,
@@ -299,19 +299,19 @@
       "found": true,
       "rect": {
         "x": 48,
-        "y": 762.9,
+        "y": 862.9,
         "w": 672,
         "h": 62.4
       },
-      "top": 762.9,
-      "bottom": 825.3,
+      "top": 862.9,
+      "bottom": 925.3,
       "left": 48,
       "right": 720,
       "inViewport": true,
       "opacity": "1",
       "display": "grid",
       "visibility": "visible",
-      "text": "Revisamos juntos Mar verifica qué cambios son posibles y decide la respuesta."
+      "text": "Seguimiento listo Queda una respuesta preparada para que la persona la confirme."
     }
   },
   "overlaps": [],
@@ -358,14 +358,14 @@
         "x": 32,
         "y": 280.1,
         "w": 704,
-        "h": 340
+        "h": 440
       }
     },
     "panel": {
       "found": true,
       "rect": {
         "x": 32,
-        "y": 634.5,
+        "y": 734.5,
         "w": 704,
         "h": 203.6
       }

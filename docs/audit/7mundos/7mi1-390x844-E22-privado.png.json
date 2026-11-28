@@ -64,15 +64,15 @@
     "rack0": {
       "found": true,
       "rect": {
-        "x": 130,
-        "y": 282,
-        "w": 130.4,
-        "h": 232.2
+        "x": 138.6,
+        "y": 296.1,
+        "w": 113,
+        "h": 201.3
       },
-      "top": 282,
-      "bottom": 514.1,
-      "left": 130,
-      "right": 260.4,
+      "top": 296.1,
+      "bottom": 497.5,
+      "left": 138.6,
+      "right": 251.6,
       "inViewport": true,
       "opacity": "1",
       "display": "block",
