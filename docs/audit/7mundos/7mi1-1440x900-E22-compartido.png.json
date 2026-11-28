@@ -1,0 +1,306 @@
+{
+  "viewport": [
+    1440,
+    900
+  ],
+  "scene": "E22-compartido",
+  "placed": true,
+  "expectedTitle": "¿Cómo quieres repartir tu capacidad?",
+  "interaction": {
+    "mode": "compartido",
+    "caption": "COMPARTIDO · 50/25/25",
+    "lit0": 10,
+    "reserved": 20
+  },
+  "housing": "compartido 50/25/25",
+  "found": true,
+  "visible": true,
+  "opacity": "1",
+  "sceneRect": {
+    "x": 0,
+    "y": -220.4,
+    "w": 1440,
+    "h": 2088.9
+  },
+  "navBottom": 61,
+  "vh": 900,
+  "vw": 1440,
+  "key": {
+    "title": {
+      "found": true,
+      "rect": {
+        "x": 80,
+        "y": -62.8,
+        "w": 681.1,
+        "h": 195.9
+      },
+      "top": -62.8,
+      "bottom": 133.1,
+      "left": 80,
+      "right": 761.1,
+      "inViewport": false,
+      "opacity": "0.4751",
+      "display": "block",
+      "visibility": "visible",
+      "text": "¿Cómo quieres repartir tu capacidad?"
+    },
+    "grid": {
+      "found": true,
+      "rect": {
+        "x": 80,
+        "y": 356.7,
+        "w": 1280,
+        "h": 1140.6
+      },
+      "top": 356.7,
+      "bottom": 1497.3,
+      "left": 80,
+      "right": 1360,
+      "inViewport": false,
+      "opacity": "1",
+      "display": "grid",
+      "visibility": "visible",
+      "text": "Capacidad total del escenario: 100 unidades ilustrativas · Demanda inicial: 85 u"
+    },
+    "left": {
+      "found": true,
+      "rect": {
+        "x": 80,
+        "y": 356.7,
+        "w": 723.3,
+        "h": 1140.6
+      },
+      "top": 356.7,
+      "bottom": 1497.3,
+      "left": 80,
+      "right": 803.3,
+      "inViewport": false,
+      "opacity": "1",
+      "display": "grid",
+      "visibility": "visible",
+      "text": "Capacidad total del escenario: 100 unidades ilustrativas · Demanda inicial: 85 u"
+    },
+    "table": {
+      "found": true,
+      "rect": {
+        "x": 113,
+        "y": 445.8,
+        "w": 657.3,
+        "h": 309.2
+      },
+      "top": 445.8,
+      "bottom": 755,
+      "left": 113,
+      "right": 770.3,
+      "inViewport": true,
+      "opacity": "1",
+      "display": "table",
+      "visibility": "visible",
+      "text": "Tipo de trabajoCantidad (0–10)Unidades por tarea (1–100)Prioridad    Agentes de "
+    },
+    "cols": {
+      "found": true,
+      "rect": {
+        "x": 113,
+        "y": 803,
+        "w": 657.3,
+        "h": 500.6
+      },
+      "top": 803,
+      "bottom": 1303.6,
+      "left": 113,
+      "right": 770.3,
+      "inViewport": false,
+      "opacity": "1",
+      "display": "grid",
+      "visibility": "visible",
+      "text": "Compartido 50 / 100  Capacidad reservada para tu negocio50 Capacidad destinada a"
+    },
+    "right": {
+      "found": true,
+      "rect": {
+        "x": 843.3,
+        "y": 356.7,
+        "w": 516.7,
+        "h": 601
+      },
+      "top": 356.7,
+      "bottom": 957.7,
+      "left": 843.3,
+      "right": 1360,
+      "inViewport": false,
+      "opacity": "1",
+      "display": "grid",
+      "visibility": "visible",
+      "text": "Escena de servidores ilustrativa: en modalidad compartida hay un rack para tu ne"
+    },
+    "stage": {
+      "found": true,
+      "rect": {
+        "x": 876.3,
+        "y": 389.7,
+        "w": 450.7,
+        "h": 332.4
+      },
+      "top": 389.7,
+      "bottom": 722.1,
+      "left": 876.3,
+      "right": 1327,
+      "inViewport": true,
+      "opacity": "1",
+      "display": "block",
+      "visibility": "visible",
+      "text": "SISTEMA ILUSTRATIVO           TU NEGOCIO  50 / 100  SOCIOS Y BECARIOS  25 / 100 "
+    },
+    "rack0": {
+      "found": true,
+      "rect": {
+        "x": 929.3,
+        "y": 483.1,
+        "w": 103.7,
+        "h": 192.6
+      },
+      "top": 483.1,
+      "bottom": 675.7,
+      "left": 929.3,
+      "right": 1033,
+      "inViewport": true,
+      "opacity": "1",
+      "display": "block",
+      "visibility": "visible",
+      "text": "TU NEGOCIO  50 / 100"
+    },
+    "rack1": {
+      "found": true,
+      "rect": {
+        "x": 1094.7,
+        "y": 472.4,
+        "w": 73.2,
+        "h": 135.5
+      },
+      "top": 472.4,
+      "bottom": 607.8,
+      "left": 1094.7,
+      "right": 1167.9,
+      "inViewport": true,
+      "opacity": "1",
+      "display": "block",
+      "visibility": "visible",
+      "text": "SOCIOS Y BECARIOS  25 / 100 · RESERVADO"
+    },
+    "rack2": {
+      "found": true,
+      "rect": {
+        "x": 1179,
+        "y": 531.9,
+        "w": 56.8,
+        "h": 114.3
+      },
+      "top": 531.9,
+      "bottom": 646.2,
+      "left": 1179,
+      "right": 1235.8,
+      "inViewport": true,
+      "opacity": "1",
+      "display": "block",
+      "visibility": "visible",
+      "text": "MIEMBROS DE LA RED  25 / 100 · RESERVADO"
+    },
+    "caption": {
+      "found": true,
+      "rect": {
+        "x": 876.3,
+        "y": 744.1,
+        "w": 450.7,
+        "h": 17.6
+      },
+      "top": 744.1,
+      "bottom": 761.7,
+      "left": 876.3,
+      "right": 1327,
+      "inViewport": true,
+      "opacity": "1",
+      "display": "block",
+      "visibility": "visible",
+      "text": "COMPARTIDO · 50/25/25"
+    },
+    "office": {
+      "found": true,
+      "rect": {
+        "x": 876.3,
+        "y": 775.7,
+        "w": 450.7,
+        "h": 149
+      },
+      "top": 775.7,
+      "bottom": 924.7,
+      "left": 876.3,
+      "right": 1327,
+      "inViewport": false,
+      "opacity": "1",
+      "display": "grid",
+      "visibility": "visible",
+      "text": "Llamadas En procesoEn proceso  WhatsApp En procesoEn espera  Documentos En esper"
+    }
+  },
+  "overlaps": [],
+  "interact": {
+    "modoCompartido": {
+      "found": true,
+      "rect": {
+        "x": 118,
+        "y": 1328.6,
+        "w": 120,
+        "h": 40
+      }
+    },
+    "modoPrivado": {
+      "found": true,
+      "rect": {
+        "x": 244,
+        "y": 1328.6,
+        "w": 88.2,
+        "h": 40
+      }
+    },
+    "stage": {
+      "found": true,
+      "rect": {
+        "x": 876.3,
+        "y": 389.7,
+        "w": 450.7,
+        "h": 332.4
+      }
+    },
+    "tabla": {
+      "found": true,
+      "rect": {
+        "x": 113,
+        "y": 445.8,
+        "w": 657.3,
+        "h": 309.2
+      }
+    },
+    "cta": {
+      "found": true,
+      "rect": {
+        "x": 250.8,
+        "y": 1383.6,
+        "w": 220.2,
+        "h": 44.4
+      }
+    }
+  },
+  "loadState": "ready",
+  "route": "efficiency",
+  "act": "efficiency",
+  "requiredKeys": [
+    "stage",
+    "rack0",
+    "rack1",
+    "rack2",
+    "caption"
+  ],
+  "keyAllInViewport": true,
+  "captureError": null
+}

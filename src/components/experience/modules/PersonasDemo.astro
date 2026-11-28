@@ -252,7 +252,7 @@ const c0 = cases[0]!;
   }
   @media (max-width: 900px) {
     /* 7M-I.1 móvil: distribución adaptada — tarjetas apiladas, sin coordenadas absolutas */
-    .pers__visual { aspect-ratio: auto; height: auto; min-height: 0; display: grid; gap: 10px; padding: 12px; overflow: visible; }
+    .pers__visual { aspect-ratio: auto; height: auto; min-height: 0; max-height: none; display: grid; gap: 10px; padding: 12px; overflow: visible; }
     .pers__wires { display: none; }
     .pers__card, .pers__source, .pers__ai, .pers__human, .pers__work { position: static; translate: none; transform: none; width: auto; min-width: 0; max-width: none; }
     .pers__ai { width: 64px; aspect-ratio: 1; justify-self: center; }

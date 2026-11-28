@@ -173,15 +173,15 @@
     "rack1": {
       "found": true,
       "rect": {
-        "x": 182.6,
-        "y": 525.4,
-        "w": 72.2,
-        "h": 132.8
+        "x": 184.4,
+        "y": 528.7,
+        "w": 68.6,
+        "h": 126.1
       },
-      "top": 525.4,
-      "bottom": 658.2,
-      "left": 182.6,
-      "right": 254.8,
+      "top": 528.7,
+      "bottom": 654.8,
+      "left": 184.4,
+      "right": 253,
       "inViewport": true,
       "opacity": "1",
       "display": "block",
@@ -191,15 +191,15 @@
     "rack2": {
       "found": true,
       "rect": {
-        "x": 247.1,
-        "y": 570.5,
-        "w": 57.6,
-        "h": 110
+        "x": 254.2,
+        "y": 573.8,
+        "w": 54.8,
+        "h": 103.4
       },
-      "top": 570.5,
-      "bottom": 680.5,
-      "left": 247.1,
-      "right": 304.6,
+      "top": 573.8,
+      "bottom": 677.2,
+      "left": 254.2,
+      "right": 309.1,
       "inViewport": true,
       "opacity": "1",
       "display": "block",
@@ -243,9 +243,7 @@
       "text": "Llamadas En procesoEn proceso  WhatsApp En procesoEn espera  Documentos En esper"
     }
   },
-  "overlaps": [
-    "rack1×rack2 (8x88px)"
-  ],
+  "overlaps": [],
   "interact": {
     "modoCompartido": {
       "found": true,

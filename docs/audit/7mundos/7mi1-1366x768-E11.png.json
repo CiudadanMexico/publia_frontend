@@ -173,12 +173,12 @@
       "found": true,
       "rect": {
         "x": 589.5,
-        "y": 176.1,
+        "y": 160.3,
         "w": 150,
         "h": 161.5
       },
-      "top": 176.1,
-      "bottom": 337.7,
+      "top": 160.3,
+      "bottom": 321.9,
       "left": 589.5,
       "right": 739.5,
       "inViewport": true,
@@ -314,9 +314,7 @@
       "text": "Revisamos juntos Mar verifica qué cambios son posibles y decide la respuesta."
     }
   },
-  "overlaps": [
-    "source×work (150x12px)"
-  ],
+  "overlaps": [],
   "interact": {
     "caso1": {
       "found": true,
