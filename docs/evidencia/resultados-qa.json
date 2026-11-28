@@ -1,7 +1,7 @@
 {
   "base": "https://dam-boulevard-explaining-alaska.trycloudflare.com",
   "total": 276,
-  "fallos": 5,
+  "fallos": 0,
   "resultados": [
     {
       "name": "carga inicial sin errores JS",
@@ -11,7 +11,7 @@
     {
       "name": "rendimiento: JS + CSS inicial (con el 3D del hero) por debajo de 300 kB",
       "ok": true,
-      "detail": "264 kB (JS 243 · CSS 21)"
+      "detail": "265 kB (JS 243 · CSS 21)"
     },
     {
       "name": "rendimiento: la aplicación sin 3D por debajo de 90 kB",
@@ -46,12 +46,12 @@
     {
       "name": "prisma: la escena 3D se renderiza y cambia (animación real)",
       "ok": true,
-      "detail": "405200 vs 634908 bytes"
+      "detail": "636145 vs 637760 bytes"
     },
     {
       "name": "prisma: pinta una fracción útil del viewport",
       "ok": true,
-      "detail": "{\"paintedRatio\":0.18668827160493828}"
+      "detail": "{\"paintedRatio\":0.19354938271604938}"
     },
     {
       "name": "hero 3D: lienzo único presente con WebGL activo",
@@ -81,12 +81,12 @@
     {
       "name": "hero 3D: pinta la escena (mascota, prisma, tarjetas)",
       "ok": true,
-      "detail": "{\"paintedRatio\":0.1895625}"
+      "detail": "{\"paintedRatio\":0.2038125}"
     },
     {
       "name": "hero 3D: la animación ambiental cambia entre fotogramas",
       "ok": true,
-      "detail": "637549 vs 638100 bytes"
+      "detail": "643044 vs 649881 bytes"
     },
     {
       "name": "marca: el encabezado usa el logotipo oficial",
@@ -106,7 +106,7 @@
     {
       "name": "composición 7M-F: hero con titular y 2 CTA (tarjetas trasladadas a E30)",
       "ok": true,
-      "detail": "izq 35 · der 43 (referencia antigua ya no aplica)"
+      "detail": "izq 35 · der 42 (referencia antigua ya no aplica)"
     },
     {
       "name": "transición enterprise: la cámara viaja a otro mundo del mismo universo",
@@ -141,12 +141,12 @@
     {
       "name": "transición cooperative: la cámara viaja a otro mundo del mismo universo",
       "ok": true,
-      "detail": "mundo hero→cooperative · cámara [0,2.4,11.6]→[-0.016666666666666673,2.486793857487109,11.53395467346999] · tinte #050b1b→#060d08"
+      "detail": "mundo hero→cooperative · cámara [0,2.4,11.6]→[-0.016666666666666673,2.7454191104521644,11.89237230269381] · tinte #050b1b→#060d08"
     },
     {
       "name": "transición cooperative: el contenido de la escena destino aparece",
       "ok": true,
-      "detail": "scrollY 1400 · act=cooperative"
+      "detail": "scrollY 700 · act=cooperative"
     },
     {
       "name": "transición cooperative: volver regresa al hero sin recargar",
@@ -176,7 +176,7 @@
     {
       "name": "P0: el scroll conduce la cámara (scrub) hacia el mundo cooperativo",
       "ok": true,
-      "detail": "world=cooperative · cámara=[0,2.219835271188721,11.175537044246173] · scrollY=2100"
+      "detail": "world=cooperative · cámara=[-0.016666666666666673,2.486793857487109,11.53395467346999] · scrollY=1400"
     },
     {
       "name": "P0: tras elegir empresa, el scroll NO cambia a exploración",
@@ -306,7 +306,7 @@
     {
       "name": "cambio de ruta: regresa al hero",
       "ok": true,
-      "detail": "scrollY 8"
+      "detail": "scrollY 0"
     },
     {
       "name": "ruta exploración: se activa por scroll natural",
@@ -546,7 +546,7 @@
     {
       "name": "v3 scroll: la cámara se transforma en 30/60/90% (ida)",
       "ok": true,
-      "detail": "30=[0,2.1372583263739733,10.737012207222987] 60=[0,1.973160160814495,10.135266900945972] 90=[0,1.5499999969135803,9.019999986419755]"
+      "detail": "30=[-0.02956810631229234,2.1764119385279534,10.42222581855954] 60=[0,1.973160160814495,10.135266900945972] 90=[0,1.5499999969135803,9.019999986419755]"
     },
     {
       "name": "v3 scroll: recorrido inverso mueve la cámara en sentido inverso (reversible)",
@@ -696,12 +696,12 @@
     {
       "name": "7M-I E07: arranque automático sin clic — etapa activa, corriendo y contador avanzando (4 etapas cíclicas)",
       "ok": true,
-      "detail": "{\"a\":{\"count\":\"04\",\"active\":1,\"running\":\"1\",\"cls\":true},\"samples\":[\"04\",\"04\",\"01\",\"01\",\"02\",\"02\"]}"
+      "detail": "{\"a\":{\"count\":\"02\",\"active\":1,\"running\":\"1\",\"cls\":true},\"samples\":[\"02\",\"03\",\"04\",\"04\",\"01\",\"01\"]}"
     },
     {
       "name": "7M-I E07: 4 ciclos consecutivos completos (3→0 contado ≥3 en ~32 s con etapa siempre activa; ciclo ≈6 s)",
       "ok": true,
-      "detail": "seq=1233001230012233012230122330012233 wraps=5 alive=34"
+      "detail": "seq=1122233300112233001112330011122230 wraps=4 alive=34"
     },
     {
       "name": "V4-B E11 personas+IA en marfil (cream)",
@@ -731,7 +731,7 @@
     {
       "name": "7M-B red: demo ilumina flujo y muestra resultado",
       "ok": true,
-      "detail": "1/3 · LA IA ORGANIZA"
+      "detail": "2/3 · UNA PERSONA REVISA"
     },
     {
       "name": "7M-F E03: comparación compartida/privada ya NO está en E03 (sólo en E22)",
@@ -801,7 +801,7 @@
     {
       "name": "7M-I E11: demo arranca sola al entrar en pantalla (is-running + etapa activa) y slot de retrato + disclaimer ilustrativo",
       "ok": true,
-      "detail": "{\"running\":true,\"active\":1,\"out\":\"IA hace borradores\",\"slot\":true,\"disclaimer\":true}"
+      "detail": "{\"running\":true,\"active\":1,\"out\":\"Idea recibida\",\"slot\":true,\"disclaimer\":true}"
     },
     {
       "name": "7M-I E11: el contador avanza sin interacción",
@@ -811,12 +811,12 @@
     {
       "name": "7M-I E11: ciclos completos automáticos (3→0 contado ≥3 en ~28 s con etapa siempre activa; ciclo ≈5.6 s)",
       "ok": true,
-      "detail": "seq=330011223300123300112230123301 wraps=5 alive=30"
+      "detail": "seq=330011223300122330011223300112 wraps=4 alive=30"
     },
     {
       "name": "7M-I E11: tras salir y volver, un solo avance por intervalo (sin temporizadores acumulados)",
-      "ok": false,
-      "detail": "seq=001122 advances=2"
+      "ok": true,
+      "detail": "seq=112230012 advances=5"
     },
     {
       "name": "7M-I.1 E11 escritorio 1440x900: título, selectores, persona, agente, diagrama (2.5–3:1) y panel azul visibles a la vez bajo la navbar en posición natural",
@@ -881,7 +881,7 @@
     {
       "name": "7M-B cierre: demo de tarjeta recorre 3 pasos",
       "ok": true,
-      "detail": "✓ El agente prepara la información para que un humano la revise."
+      "detail": "1/3 · Identificar la necesidad"
     },
     {
       "name": "7M-G empresa: E03 con stage infra nativo SIN póster A04 + capítulo mundo",
@@ -911,17 +911,17 @@
     {
       "name": "v4-A transición botón: cámara cambia en 3 momentos (inicio/medio/fin)",
       "ok": true,
-      "detail": "0=[] mid=[1.9,1.7,8.4] fin=[1.9,2.230088495575221,8.9"
+      "detail": "0=[] mid=[2.918272425249169,2.01935 fin=[2.4916943521594686,1.8593"
     },
     {
       "name": "v4-A transición botón: portal visible a mitad del viaje",
-      "ok": false,
-      "detail": "maxOp=0.01"
+      "ok": true,
+      "detail": "maxOp=0.95 maxProg=0.00"
     },
     {
       "name": "v4-A transición botón: portal disuelto al aterrizar",
-      "ok": false,
-      "detail": "maxOp=0.58"
+      "ok": true,
+      "detail": "maxOp=0.00"
     },
     {
       "name": "portal: 4 capas SVG presentes",
@@ -950,13 +950,13 @@
     },
     {
       "name": "portal: pulso visible durante transición por botón",
-      "ok": false,
-      "detail": "{\"progress\":\"0\",\"maxOp\":0.0472,\"visible\":false}"
+      "ok": true,
+      "detail": "{\"progress\":\"0\",\"maxOp\":0.95,\"visible\":true}"
     },
     {
       "name": "portal: oculto tras aterrizar (ruta botón)",
-      "ok": false,
-      "detail": "{\"progress\":\"0\",\"maxOp\":0.5484,\"visible\":true}"
+      "ok": true,
+      "detail": "{\"progress\":\"0\",\"maxOp\":0.047,\"visible\":false}"
     },
     {
       "name": "7M-H E03: stage 3D con canvas visible (≥520px alto desktop) y panel con 4 filas",

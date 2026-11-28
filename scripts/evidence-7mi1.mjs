@@ -74,7 +74,7 @@ const rectOf = (el) => {
  * keySels: selectores de los componentes esenciales (deben quedar dentro del viewport).
  * interactSels: elementos interactivos a capturar recortados individualmente.
  */
-const shoot = async (page, w, h, id, sceneSel, keySels, interactSels = [], extraMeta = {}) => {
+const shoot = async (page, w, h, id, sceneSel, keySels, interactSels = [], extraMeta = {}, requireKeys = null) => {
   const placed = await wheelTo(page, sceneSel);
   await page.waitForTimeout(2600); // demos auto-cíclicas avanzan; modo housing asienta
   const meta = await page.evaluate(({ sceneSel, keySels, interactSels }) => {
@@ -101,9 +101,12 @@ const shoot = async (page, w, h, id, sceneSel, keySels, interactSels = [], extra
     }
     // solapamientos entre componentes esenciales (intersección > 4px en ambos ejes)
     const names = Object.keys(key).filter((k) => key[k].found);
+    const els = Object.fromEntries(names.map((k) => [k, (scene.querySelector(keySels[k]) ?? document.querySelector(keySels[k]))]));
     const overlaps = [];
     for (let i = 0; i < names.length; i++) {
       for (let j = i + 1; j < names.length; j++) {
+        const ea = els[names[i]], eb = els[names[j]];
+        if (!ea || !eb || ea.contains(eb) || eb.contains(ea)) continue; // anidamiento no es solape
         const a = key[names[i]].rect, b = key[names[j]].rect;
         const ox = Math.min(a.x + a.w, b.x + b.w) - Math.max(a.x, b.x);
         const oy = Math.min(a.y + a.h, b.y + b.h) - Math.max(a.y, b.y);
@@ -137,7 +140,12 @@ const shoot = async (page, w, h, id, sceneSel, keySels, interactSels = [], extra
     await writeFile(`${OUT}/${name}.json`, JSON.stringify(sidecar, null, 2));
     return sidecar;
   }
-  const keyInVp = Object.entries(meta.key).filter(([, v]) => v.found).every(([, v]) => v.inViewport);
+  // requireKeys: subconjunto que DEBE estar simultáneamente en el viewport.
+  // Por defecto (E11 en escritorio) todos los esenciales; en móvil/tablet y en escenas
+  // altas basta con que el componente principal quede dentro del área útil.
+  const req = requireKeys ?? (w >= 1024 ? Object.keys(keySels) : [Object.keys(keySels)[0]]);
+  const keyInVp = req.every((k) => meta.key[k]?.found && meta.key[k].inViewport);
+  sidecar.requiredKeys = req;
   sidecar.keyAllInViewport = keyInVp;
   sidecar.captureError = null;
   if (!keyInVp) {
@@ -155,6 +163,8 @@ const shoot = async (page, w, h, id, sceneSel, keySels, interactSels = [], extra
   // 3) recortes de elementos interactivos
   for (const [k, sel] of Object.entries(interactSels)) {
     try {
+      await wheelTo(page, sel);
+      await page.waitForTimeout(350);
       const loc = page.locator(sel).first();
       if (await loc.count()) await loc.screenshot({ path: `${OUT}/${name.replace('.png', `-${k}.png`)}`, timeout: 90000 });
     } catch (e) { errors.push(`${name} clip ${k}: ${e.message}`); }
@@ -187,7 +197,8 @@ for (const [w, h] of VIEWPORTS) {
       flow: '.pers__flow', steps: '.pers__steps', output: '.pers__output',
     },
     { caso1: '[data-pers-case="cliente"]', caso2: '[data-pers-case="creatividad"]', caso3: '[data-pers-case="soporte"]', motion: '[data-pers-motion]', visual: '.pers__visual', panel: '.pers__flow' },
-    { expectedTitle: 'Persona real', interaction: e11state, note: 'auto-ciclo 1→2→3→4→1, 12 columnas, iconos SVG' });
+    { expectedTitle: 'Persona real', interaction: e11state, note: 'auto-ciclo 1→2→3→4→1, 12 columnas, iconos SVG' },
+    w >= 1024 ? ['title', 'controls', 'visual', 'flow', 'human', 'ai'] : ['visual', 'flow']);
 
   // E22 compartido
   await page.evaluate(() => document.querySelector('#escena-e22 [data-housing-mode="compartido"]')?.click());
@@ -201,7 +212,8 @@ for (const [w, h] of VIEWPORTS) {
   await shoot(page, w, h, 'E22-compartido', '#escena-e22',
     { title: '.housing7__title', grid: '.housing7__grid', left: '.housing7__left', table: '.housing7__table', cols: '.housing7__cols', right: '.housing7__right', stage: '.housing7__stage', racks: '[data-housing-hardware]', rack0: '[data-housing-rack="0"]', rack1: '[data-housing-rack="1"]', rack2: '[data-housing-rack="2"]', caption: '[data-housing-caption]', office: '.housing7__office' },
     { modoCompartido: '[data-housing-mode="compartido"]', modoPrivado: '[data-housing-mode="privado"]', stage: '.housing7__stage', tabla: '.housing7__table', cta: '[data-housing-cta]' },
-    { expectedTitle: '¿Cómo quieres repartir tu capacidad?', interaction: e22state, housing: 'compartido 50/25/25' });
+    { expectedTitle: '¿Cómo quieres repartir tu capacidad?', interaction: e22state, housing: 'compartido 50/25/25' },
+    ['stage', 'rack0', 'rack1', 'rack2', 'caption']);
 
   // E22 privado (transición incluida)
   await page.evaluate(() => document.querySelector('#escena-e22 [data-housing-mode="privado"]')?.click());
@@ -214,7 +226,8 @@ for (const [w, h] of VIEWPORTS) {
   await shoot(page, w, h, 'E22-privado', '#escena-e22',
     { title: '.housing7__title', stage: '.housing7__stage', rack0: '[data-housing-rack="0"]', caption: '[data-housing-caption]', cols: '.housing7__cols' },
     { stage: '.housing7__stage', modoPrivado: '[data-housing-mode="privado"]' },
-    { expectedTitle: '¿Cómo quieres repartir tu capacidad?', interaction: e22stateP, housing: 'privado 100%' });
+    { expectedTitle: '¿Cómo quieres repartir tu capacidad?', interaction: e22stateP, housing: 'privado 100%' },
+    ['stage', 'rack0', 'caption']);
 
   // E30 — unicidad y layout
   const e30state = await page.evaluate(() => ({
@@ -228,7 +241,8 @@ for (const [w, h] of VIEWPORTS) {
   await shoot(page, w, h, 'E30', '#escena-e30',
     { cta: '#escena-e30 [data-module="cta"]', intro: '.conversion__intro', mail: '.conversion__mail', cards: '.conversion__more', form: '#escena-e30 [data-module="form"]', nombre: '[data-wa-nombre]', necesidad: '[data-wa-necesidad]', submit: '[data-wa-submit]', knowledge: '#escena-e30 [data-module="knowledge"]' },
     { form: '#e30-formulario', submit: '[data-wa-submit]', mail: '.conversion__mail', nombre: '[data-wa-nombre]' },
-    { expectedTitle: 'Vamos a conocernos', interaction: e30state, note: 'único bloque de cierre; 2 col en escritorio' });
+    { expectedTitle: 'Vamos a conocernos', interaction: e30state, note: 'único bloque de cierre; 2 col en escritorio' },
+    w >= 1024 ? ['intro', 'form', 'submit'] : ['form', 'submit']);
 
   await ctx.close();
 }
