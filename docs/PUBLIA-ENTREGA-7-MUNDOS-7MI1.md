@@ -37,4 +37,6 @@ Por escena (E11, E22-compartido, E22-privado, E30) × 5 viewports (390×844, 768
 - Unitarios 25/25 · `tsc --noEmit` limpio · build OK · una sola corrida de QA a la vez (logs únicos).
 - No se tocó: hero, motor de scroll/pins, rutas, E07, precios/membresías, catálogo, producción.
 
-**QA E2E staging:** PENDIENTE (run en curso) — ver commit final.
+**QA E2E staging (`scripts/qa.mjs`, corrida en solitario sobre árbol final):** **276/276 criterios verificados, EXIT=0** (log `.tmp/qa-7mi1-f4.log`). Incluye los nuevos 7M-I.1: E11 a 12 columnas con simultaneidad título+selectores+diagrama+panel bajo la navbar medida a 1440×900 y 1366×768, sin `}` suelto ni pictogramas en textos; E22 a 12 columnas con racks dentro del stage y cero solapamientos en ambas modalidades; E30 con cta(5)/form(7) lado a lado, 1 form/1 wa-form/1 submit en todo el Home y cero IDs duplicados en cierre/footer.
+
+**Evidencia visual acreditada (`scripts/evidence-7mi1.mjs`, EXIT=0, `7mi1-errores.json` vacío):** 20 escenas (E11, E22-compartido, E22-privado, E30 × 5 viewports 390×844→1920×1080) — cada una con captura de viewport real + sección completa + recortes por elemento interactivo y sidecar JSON con coordenadas respecto a viewport/navbar, cero solapamientos detectados y `keyAllInViewport=true`; ningún PNG se acreditó con el elemento principal fuera de pantalla. Videos: `.tmp-vids/7mi1-e11-continuo/`, `7mi1-e22-cambio-escenario/`, `7mi1-e30-navegacion/` (1440×900).
