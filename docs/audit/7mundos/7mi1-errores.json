@@ -1,9 +1,0 @@
-{
-  "generatedAt": "2026-11-28T15:06:52.606Z",
-  "errors": [
-    "7mi1-1440x900-E30.png clip mail: locator.screenshot: ENOSPC: no space left on device, write",
-    "7mi1-1920x1080-E22-compartido.png clip stage: locator.screenshot: ENOSPC: no space left on device, write",
-    "7mi1-1920x1080-E30.png: viewport: ENOSPC: no space left on device, write",
-    "7mi1-1920x1080-E30.png clip nombre: locator.screenshot: ENOSPC: no space left on device, write"
-  ]
-}

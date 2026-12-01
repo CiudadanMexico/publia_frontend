@@ -246,18 +246,18 @@
       "rect": {
         "x": 589.5,
         "y": 325.2,
-        "w": 169.6,
+        "w": 167.5,
         "h": 74.1
       },
       "top": 325.2,
       "bottom": 399.3,
       "left": 589.5,
-      "right": 759.1,
+      "right": 756.9,
       "inViewport": true,
       "opacity": "1",
       "display": "block",
       "visibility": "visible",
-      "text": "EN PROCESO  Revisión humana en curso"
+      "text": "EN PROCESO  El agente está trabajando"
     },
     "flow": {
       "found": true,
@@ -311,7 +311,7 @@
       "opacity": "1",
       "display": "grid",
       "visibility": "visible",
-      "text": "Revisamos juntos Mar verifica qué cambios son posibles y decide la respuesta."
+      "text": "IA organiza Clasifica el asunto y reúne los datos necesarios."
     }
   },
   "overlaps": [],

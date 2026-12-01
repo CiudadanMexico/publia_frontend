@@ -226,7 +226,7 @@ for (const [w, h] of VIEWPORTS) {
     },
     { caso1: '[data-pers-case="cliente"]', caso2: '[data-pers-case="creatividad"]', caso3: '[data-pers-case="soporte"]', motion: '[data-pers-motion]', visual: '.pers__visual', panel: '.pers__flow' },
     { expectedTitle: 'Persona real', interaction: e11state, note: 'auto-ciclo 1→2→3→4→1, 12 columnas, iconos SVG' },
-    w >= 1024 ? ['title', 'controls', 'visual', 'flow', 'human', 'ai'] : ['visual', 'flow']);
+    w >= 1024 ? ['title', 'controls', 'visual', 'flow', 'human', 'ai'] : ['visual']);
 
   // E22 compartido
   await page.evaluate(() => document.querySelector('#escena-e22 [data-housing-mode="compartido"]')?.click());
