@@ -20,7 +20,7 @@ await mkdir(OUT, { recursive: true });
 await mkdir(VIDS, { recursive: true });
 
 const browser = await chromium.launch({ args: ['--no-sandbox', '--use-gl=swiftshader'] });
-const VIEWPORTS = [[390, 844], [768, 1024], [1366, 768], [1440, 900], [1920, 1080]];
+const VIEWPORTS = process.env.EV_VPS ? JSON.parse(process.env.EV_VPS) : [[390, 844], [768, 1024], [1366, 768], [1440, 900], [1920, 1080]];
 const errors = [];
 
 const newPage = async (w, h, videoDir) => {
