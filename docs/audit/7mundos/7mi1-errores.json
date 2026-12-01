@@ -1,6 +1,9 @@
 {
-  "generatedAt": "2026-11-28T13:35:58.907Z",
+  "generatedAt": "2026-11-28T15:06:52.606Z",
   "errors": [
-    "7mi1-390x844-E11.png: componentes clave fuera del viewport (title,eyebrow,lead,cta,controls,cases,flow,output) — NO acreditada"
+    "7mi1-1440x900-E30.png clip mail: locator.screenshot: ENOSPC: no space left on device, write",
+    "7mi1-1920x1080-E22-compartido.png clip stage: locator.screenshot: ENOSPC: no space left on device, write",
+    "7mi1-1920x1080-E30.png: viewport: ENOSPC: no space left on device, write",
+    "7mi1-1920x1080-E30.png clip nombre: locator.screenshot: ENOSPC: no space left on device, write"
   ]
 }

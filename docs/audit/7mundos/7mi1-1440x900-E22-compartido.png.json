@@ -30,16 +30,16 @@
       "found": true,
       "rect": {
         "x": 80,
-        "y": -62.8,
+        "y": -65.2,
         "w": 681.1,
         "h": 195.9
       },
-      "top": -62.8,
-      "bottom": 133.1,
+      "top": -65.2,
+      "bottom": 130.8,
       "left": 80,
       "right": 761.1,
       "inViewport": false,
-      "opacity": "0.4751",
+      "opacity": "0.5656",
       "display": "block",
       "visibility": "visible",
       "text": "¿Cómo quieres repartir tu capacidad?"

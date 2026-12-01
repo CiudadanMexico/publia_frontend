@@ -1759,6 +1759,7 @@ check('v4-A: capítulos narrativos presentes (>=5)', arrivals.chapters >= 5, `${
 await page.evaluate(() => { try { sessionStorage.clear(); } catch {} });
 await page.goto(BASE, { waitUntil: 'domcontentloaded', timeout: 90000 }).catch(() => {});
 await pscroll(0);
+await page.waitForFunction(() => document.querySelector('[data-prism-canvas]')?.dataset.world === 'hero' && !!document.querySelector('[data-prism-canvas]')?.dataset.camera, null, { timeout: 60000 }).catch(() => {});
 await page.waitForTimeout(2600);
 const camAt = async () => page.evaluate(() => document.querySelector('[data-prism-canvas]')?.dataset.camera ?? '');
 const cam0 = await camAt();
