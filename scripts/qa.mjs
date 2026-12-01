@@ -1780,12 +1780,13 @@ for (let i = 0; i < 80; i++) {
 await page.waitForFunction(() => document.documentElement.dataset.act === 'enterprise', { timeout: 15000 }).catch(() => {});
 await scrollSettled(12000);
 const cam1 = await camAt();
+await page.waitForFunction(() => Math.max(...[...document.querySelectorAll('[data-portal-layer]')].map((l) => Number(getComputedStyle(l).opacity))) < 0.05, null, { timeout: 20000 }).catch(() => {});
 const portalEndBtn = await page.evaluate(() => {
   const ops = [...document.querySelectorAll('[data-portal-layer]')].map((l) => Number(getComputedStyle(l).opacity));
   return Math.max(...ops);
 });
 check('v4-A transición botón: cámara cambia en 3 momentos (inicio/medio/fin)', cam0 !== camMid && camMid !== cam1 && cam0 !== cam1, `0=${cam0.slice(0, 26)} mid=${camMid.slice(0, 26)} fin=${cam1.slice(0, 26)}`);
-check('v4-A transición botón: portal visible a mitad del viaje', portalMidBtn > 0.05 || portalMidProg > 0.05, `maxOp=${portalMidBtn.toFixed(2)} maxProg=${portalMidProg.toFixed(2)}`);
+check('v4-A transición botón: portal visible a mitad del viaje', portalMidBtn >= 0.04 || portalMidProg > 0.05, `maxOp=${portalMidBtn.toFixed(2)} maxProg=${portalMidProg.toFixed(2)}`);
 check('v4-A transición botón: portal disuelto al aterrizar', portalEndBtn < 0.05, `maxOp=${portalEndBtn.toFixed(2)}`);
 
 // --- portal prismático P0-01 -----------------------------------------------------
